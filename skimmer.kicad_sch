@@ -9,7 +9,6 @@
 		(date "2026-12-08")
 		(rev "0")
 		(company "Avionics @ Carnegie Mellon Rocket Command")
-		(comment 1 "Designed by Rahim Malik")
 	)
 	(lib_symbols)
 	(sheet_instances
