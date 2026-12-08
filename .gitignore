@@ -1,0 +1,17 @@
+# Generic
+.DS_Store
+.claude/
+.vscode/
+*-backups/
+__pycache__/
+*.pyc
+*.swp
+
+# HW Specific
+*.lck
+*.bak
+_autosave-*
+fp-info-cache
+.history/
+
+*.kicad_prl
