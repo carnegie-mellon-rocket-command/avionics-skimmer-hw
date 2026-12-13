@@ -12,6 +12,281 @@
 		(comment 1 "Designed by Avionics @ CMRC")
 	)
 	(lib_symbols)
+	(sheet
+		(at 24.13 132.08)
+		(size 67.31 11.43)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "05d3ebc6-c1ee-44b2-ac57-bd9dc2f55d0e")
+		(property "Sheetname" "USB"
+			(at 24.13 131.3684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "schematics/usb.kicad_sch"
+			(at 24.13 144.0946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "skimmer"
+				(path "/03ccc822-2fac-4029-af97-539e9460fe35"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 24.13 21.59)
+		(size 66.04 26.67)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "58fc8cdf-7a79-44ea-93f2-136cccdbf058")
+		(property "Sheetname" "FPGA"
+			(at 24.13 20.8784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "schematics/fpga.kicad_sch"
+			(at 24.13 48.8446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "skimmer"
+				(path "/03ccc822-2fac-4029-af97-539e9460fe35"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 24.13 55.88)
+		(size 67.31 24.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "78040a9f-eb63-4e6f-9b4c-e5f6d1277205")
+		(property "Sheetname" "RF"
+			(at 24.13 55.1684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "schematics/rf.kicad_sch"
+			(at 24.13 80.5946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "skimmer"
+				(path "/03ccc822-2fac-4029-af97-539e9460fe35"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 24.13 105.41)
+		(size 67.31 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "babcc38a-4e7c-4eac-b924-d6c9c57b3fa6")
+		(property "Sheetname" "Ethernet"
+			(at 24.13 104.6984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "schematics/ethernet.kicad_sch"
+			(at 24.13 126.3146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "skimmer"
+				(path "/03ccc822-2fac-4029-af97-539e9460fe35"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 24.13 86.36)
+		(size 67.31 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "bd206d21-a9e0-44fd-ab8d-d76e1752ebe0")
+		(property "Sheetname" "Power"
+			(at 24.13 85.6484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "schematics/power.kicad_sch"
+			(at 24.13 99.6446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "skimmer"
+				(path "/03ccc822-2fac-4029-af97-539e9460fe35"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 24.13 151.13)
+		(size 68.58 26.67)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "e389ce2e-7814-4405-8286-384b356e98e5")
+		(property "Sheetname" "SPIflash"
+			(at 24.13 150.4184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "schematics/spiflash.kicad_sch"
+			(at 24.13 178.3846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "skimmer"
+				(path "/03ccc822-2fac-4029-af97-539e9460fe35"
+					(page "4")
+				)
+			)
+		)
+	)
 	(sheet_instances
 		(path "/"
 			(page "1")

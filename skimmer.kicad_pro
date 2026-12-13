@@ -899,17 +899,42 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "pelican.kicad_sch",
-        "name": "pelican",
+        "filename": "skimmer.kicad_sch",
+        "name": "skimmer",
         "uuid": "03ccc822-2fac-4029-af97-539e9460fe35"
       }
     ],
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
     [
-      "0e579e83-9566-4efa-8aa8-4c2586e4e390",
+      "03ccc822-2fac-4029-af97-539e9460fe35",
       "skimmer"
+    ],
+    [
+      "babcc38a-4e7c-4eac-b924-d6c9c57b3fa6",
+      "Ethernet"
+    ],
+    [
+      "58fc8cdf-7a79-44ea-93f2-136cccdbf058",
+      "FPGA"
+    ],
+    [
+      "e389ce2e-7814-4405-8286-384b356e98e5",
+      "SPIflash"
+    ],
+    [
+      "bd206d21-a9e0-44fd-ab8d-d76e1752ebe0",
+      "Power"
+    ],
+    [
+      "78040a9f-eb63-4e6f-9b4c-e5f6d1277205",
+      "RF"
+    ],
+    [
+      "05d3ebc6-c1ee-44b2-ac57-bd9dc2f55d0e",
+      "USB"
     ]
   ],
   "text_variables": {},
