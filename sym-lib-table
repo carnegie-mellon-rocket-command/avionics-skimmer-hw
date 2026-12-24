@@ -1,3 +1,5 @@
 (sym_lib_table
 	(version 7)
+	(lib (name "LM61460AFSQRJRRQ1") (type "KiCad") (uri "${KIPRJMOD}/ExternalSymbolsUsed/LM61460AFSQRJRRQ1/LM61460AFSQRJRRQ1.kicad_sym") (options "") (descr ""))
+	(lib (name "ADP1755ACPZ-R7") (type "KiCad") (uri "${KIPRJMOD}/ExternalSymbolsUsed/ADP1755ACPZ-R7/ADP1755ACPZ-R7.kicad_sym") (options "") (descr ""))
 )
