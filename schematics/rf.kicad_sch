@@ -67,7 +67,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "8274a7bf-2f61-455e-9ee8-6890262068b1")
-		(property "Sheetname" "ADC"
+		(property "Sheetname" "AD9364"
 			(at 24.13 31.0384 0)
 			(show_name no)
 			(do_not_autoplace no)
