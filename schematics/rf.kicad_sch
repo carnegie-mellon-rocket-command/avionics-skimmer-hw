@@ -5,4 +5,142 @@
 	(uuid "8daec433-5f84-4d6c-b118-19304dcf6284")
 	(paper "A4")
 	(lib_symbols)
+	(sheet
+		(at 24.13 96.52)
+		(size 62.23 49.53)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "03d12e5d-36a3-4525-a472-be0e04550257")
+		(property "Sheetname" "power amp"
+			(at 24.13 95.8084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "poweramp_rf_skimmer.kicad_sch"
+			(at 24.13 146.6346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "skimmer"
+				(path "/03ccc822-2fac-4029-af97-539e9460fe35/78040a9f-eb63-4e6f-9b4c-e5f6d1277205"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 24.13 31.75)
+		(size 59.69 53.34)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "8274a7bf-2f61-455e-9ee8-6890262068b1")
+		(property "Sheetname" "ADC"
+			(at 24.13 31.0384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "adc_rf_skimmer.kicad_sch"
+			(at 24.13 85.6746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "skimmer"
+				(path "/03ccc822-2fac-4029-af97-539e9460fe35/78040a9f-eb63-4e6f-9b4c-e5f6d1277205"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 24.13 154.94)
+		(size 62.23 34.29)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b1d5b9ff-db68-4be1-8532-79e19e8788cc")
+		(property "Sheetname" "Bandpass"
+			(at 24.13 154.2284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "bandpass_rf_skimmer.kicad_sch"
+			(at 24.13 189.8146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "skimmer"
+				(path "/03ccc822-2fac-4029-af97-539e9460fe35/78040a9f-eb63-4e6f-9b4c-e5f6d1277205"
+					(page "10")
+				)
+			)
+		)
+	)
 )

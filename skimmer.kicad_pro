@@ -904,7 +904,7 @@
         "uuid": "03ccc822-2fac-4029-af97-539e9460fe35"
       }
     ],
-    "used_designators": "",
+    "used_designators": "#PWR1001,J1001,FL1001",
     "variants": []
   },
   "sheets": [
@@ -935,6 +935,18 @@
     [
       "05d3ebc6-c1ee-44b2-ac57-bd9dc2f55d0e",
       "USB"
+    ],
+    [
+      "8274a7bf-2f61-455e-9ee8-6890262068b1",
+      "ADC"
+    ],
+    [
+      "03d12e5d-36a3-4525-a472-be0e04550257",
+      "power amp"
+    ],
+    [
+      "b1d5b9ff-db68-4be1-8532-79e19e8788cc",
+      "Bandpass"
     ]
   ],
   "text_variables": {},

@@ -1,3 +1,4 @@
 (fp_lib_table
 	(version 7)
+	(lib (name "FLT_CBP-915C+") (type "KiCad") (uri "${KIPRJMOD}/libraries/FLT_CBP-915C+/footprints.pretty") (options "") (descr ""))
 )
