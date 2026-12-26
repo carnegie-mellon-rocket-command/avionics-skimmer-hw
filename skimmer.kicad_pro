@@ -518,8 +518,8 @@
     "meta": {
       "version": 5
     },
-    "net_colors": {},
-    "netclass_assignments": {},
+    "net_colors": null,
+    "netclass_assignments": null,
     "netclass_patterns": []
   },
   "pcbnew": {
@@ -905,7 +905,7 @@
         "uuid": "03ccc822-2fac-4029-af97-539e9460fe35"
       }
     ],
-    "used_designators": "#PWR401-402,#PWR801-833,#PWR1001,C401,C801-802,FL1001,IC801,J1001,R801-803,U401",
+    "used_designators": "J1001,IC801,FL1001,#PWR401-402,#PWR801-833,#PWR1001-1012,C401,C801-802,R801-803,U401",
     "variants": []
   },
   "sheets": [
