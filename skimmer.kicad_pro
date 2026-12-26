@@ -899,17 +899,30 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "pelican.kicad_sch",
-        "name": "pelican",
+        "filename": "skimmer.kicad_sch",
+        "name": "skimmer",
         "uuid": "03ccc822-2fac-4029-af97-539e9460fe35"
       }
     ],
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
     [
-      "0e579e83-9566-4efa-8aa8-4c2586e4e390",
+      "03ccc822-2fac-4029-af97-539e9460fe35",
       "skimmer"
+    ],
+    [
+      "bce663e8-7953-4a34-abae-a8afc04e778b",
+      "USB-C Charging"
+    ],
+    [
+      "6be8edc4-ff00-46da-8965-c1f043164b54",
+      "Pelican A USB-C"
+    ],
+    [
+      "38e2c911-7597-4e40-a4d5-10e3105e2d3a",
+      "Pelican B USB-C"
     ]
   ],
   "text_variables": {},

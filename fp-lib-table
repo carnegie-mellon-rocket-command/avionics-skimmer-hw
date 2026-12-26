@@ -1,3 +1,4 @@
 (fp_lib_table
 	(version 7)
+	(lib (name "U_USB3300-EZK") (type "KiCad") (uri "${KIPRJMOD}/libraries/U_USB3300-EZK/footprints.pretty") (options "") (descr ""))
 )
