@@ -3765,6 +3765,10 @@
 		(uuid "64c1a468-f4d6-4e92-8a5d-0b5e6e813366")
 	)
 	(no_connect
+		(at 121.92 142.24)
+		(uuid "7ecc1791-4a89-45c5-b96b-c0d4c80aa503")
+	)
+	(no_connect
 		(at 121.92 81.28)
 		(uuid "7ef2b562-2ca0-4b8f-a57d-19b8b0f1d968")
 	)
@@ -3867,16 +3871,6 @@
 			(type default)
 		)
 		(uuid "04c610b6-9c8d-491f-81a0-953c51c8fcd8")
-	)
-	(wire
-		(pts
-			(xy 118.11 142.24) (xy 118.11 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "06579383-54ff-4087-8bb8-b84297937901")
 	)
 	(wire
 		(pts
@@ -5247,16 +5241,6 @@
 			(type default)
 		)
 		(uuid "d4ea87ae-49ab-4940-9249-85095c446817")
-	)
-	(wire
-		(pts
-			(xy 121.92 142.24) (xy 118.11 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d65a1461-ad6b-41ea-a662-07cb3b4d9fe8")
 	)
 	(wire
 		(pts

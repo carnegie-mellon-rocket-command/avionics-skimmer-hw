@@ -831,7 +831,7 @@
 		)
 		(uuid "59aa3608-dd9c-4ca1-a33b-190cb2675338")
 	)
-	(hierarchical_label "FLASH_CS_ND"
+	(hierarchical_label "FLASH_CS_N"
 		(shape input)
 		(at 102.87 77.47 180)
 		(effects
@@ -853,7 +853,7 @@
 		)
 		(uuid "a5aa8467-b224-4eca-9ed3-a1f4bbc40670")
 	)
-	(hierarchical_label "FLASH_I03"
+	(hierarchical_label "FLASH_IO3"
 		(shape bidirectional)
 		(at 102.87 90.17 180)
 		(effects
