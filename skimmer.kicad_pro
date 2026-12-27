@@ -904,7 +904,7 @@
         "uuid": "03ccc822-2fac-4029-af97-539e9460fe35"
       }
     ],
-    "used_designators": "#PWR1001,J1001,FL1001",
+    "used_designators": "U101-102,U601-602,U901-902,Q101,Q601,Q901,T901,D901,L901-906,#PWR101-104,#PWR601-604,#PWR901-921,C901-921,R901-904",
     "variants": []
   },
   "sheets": [
