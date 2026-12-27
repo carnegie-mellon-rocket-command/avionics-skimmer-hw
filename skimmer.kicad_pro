@@ -905,7 +905,7 @@
         "uuid": "03ccc822-2fac-4029-af97-539e9460fe35"
       }
     ],
-    "used_designators": "#PWR401-402,#PWR801-833,#PWR1001,C401,C801-802,FL1001,IC801,J1001,R801-803,U401",
+    "used_designators": "#PWR401-402,#PWR801-835,#PWR1001,C401,C801-804,FL1001,IC801,J1001,R801-803,U401,Y801",
     "variants": []
   },
   "sheets": [
