@@ -4030,6 +4030,12 @@
 		)
 	)
 	(junction
+		(at 265.43 166.37)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0260f80d-fe95-4fac-9bef-8eff46daf8e9")
+	)
+	(junction
 		(at 118.11 121.92)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4210,10 +4216,22 @@
 		(uuid "a20b6af2-4c14-4e56-82d1-123bc4816a33")
 	)
 	(junction
+		(at 265.43 179.07)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ab6586b6-3ca8-46c8-b4d1-32742d55eeb0")
+	)
+	(junction
 		(at 118.11 139.7)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "abb68161-f8e6-4a66-93ef-5c4c070fb1c9")
+	)
+	(junction
+		(at 217.17 179.07)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b407002c-e500-42bd-a0e7-8fefa6ff1f55")
 	)
 	(junction
 		(at 190.5 195.58)
@@ -4238,6 +4256,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c009fdf7-7edd-4df7-bcd3-725aefdb6c36")
+	)
+	(junction
+		(at 217.17 166.37)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c296697d-3298-4f08-8b2d-722bc64a723f")
 	)
 	(junction
 		(at 118.11 53.34)
@@ -4509,6 +4533,16 @@
 	)
 	(wire
 		(pts
+			(xy 217.17 166.37) (xy 217.17 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e1278b9-02e7-40fc-981d-a4e56750e149")
+	)
+	(wire
+		(pts
 			(xy 190.5 175.26) (xy 194.31 175.26)
 		)
 		(stroke
@@ -4536,6 +4570,16 @@
 			(type default)
 		)
 		(uuid "14e594c0-fd71-4f9a-ae83-724455ac5e5c")
+	)
+	(wire
+		(pts
+			(xy 265.43 166.37) (xy 265.43 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1568c8c6-46b1-4b33-81f1-8576999bb30b")
 	)
 	(wire
 		(pts
@@ -5049,6 +5093,16 @@
 	)
 	(wire
 		(pts
+			(xy 242.57 166.37) (xy 265.43 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56729848-de74-44b3-aa76-c1a6b14cbb73")
+	)
+	(wire
+		(pts
 			(xy 114.3 193.04) (xy 121.92 193.04)
 		)
 		(stroke
@@ -5429,6 +5483,26 @@
 	)
 	(wire
 		(pts
+			(xy 265.43 151.13) (xy 265.43 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7cb8b4a7-0e40-47e9-a2e1-8056722cf851")
+	)
+	(wire
+		(pts
+			(xy 217.17 179.07) (xy 217.17 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e049f4c-b2eb-420b-beeb-9c0b62ebc4ef")
+	)
+	(wire
+		(pts
 			(xy 190.5 139.7) (xy 194.31 139.7)
 		)
 		(stroke
@@ -5616,6 +5690,16 @@
 			(type default)
 		)
 		(uuid "9d5e9af4-3a9b-4629-b42c-e1c5bf22b675")
+	)
+	(wire
+		(pts
+			(xy 217.17 166.37) (xy 234.95 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e90d732-ae0c-4eee-bc08-faad2d95e934")
 	)
 	(wire
 		(pts
@@ -6049,6 +6133,16 @@
 	)
 	(wire
 		(pts
+			(xy 217.17 151.13) (xy 234.95 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ded8f81e-5c13-4f69-94f7-1c68a0138f76")
+	)
+	(wire
+		(pts
 			(xy 115.57 144.78) (xy 118.11 144.78)
 		)
 		(stroke
@@ -6276,6 +6370,16 @@
 			(type default)
 		)
 		(uuid "f83978b4-f7e8-433a-bf27-82f020b2c5be")
+	)
+	(wire
+		(pts
+			(xy 242.57 151.13) (xy 265.43 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8a73f42-b0bc-4d7b-aae6-c7eda73fdec4")
 	)
 	(wire
 		(pts
@@ -8179,6 +8283,86 @@
 			(project "skimmer"
 				(path "/03ccc822-2fac-4029-af97-539e9460fe35/78040a9f-eb63-4e6f-9b4c-e5f6d1277205/8274a7bf-2f61-455e-9ee8-6890262068b1"
 					(reference "#PWR0803")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 238.76 166.37 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "57afaf31-a574-4157-8921-b2fb0990594b")
+		(property "Reference" "C806"
+			(at 238.76 158.75 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10uF"
+			(at 238.76 161.29 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 242.57 165.4048 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 238.76 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 238.76 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3a2f10c2-c38a-4eb3-ab02-9b85abe59b83")
+		)
+		(pin "2"
+			(uuid "3a5550f1-fbe5-4ac1-99a5-dcc6ea25e035")
+		)
+		(instances
+			(project "skimmer"
+				(path "/03ccc822-2fac-4029-af97-539e9460fe35/78040a9f-eb63-4e6f-9b4c-e5f6d1277205/8274a7bf-2f61-455e-9ee8-6890262068b1"
+					(reference "C806")
 					(unit 1)
 				)
 			)
@@ -10987,6 +11171,86 @@
 			(project "skimmer"
 				(path "/03ccc822-2fac-4029-af97-539e9460fe35/78040a9f-eb63-4e6f-9b4c-e5f6d1277205/8274a7bf-2f61-455e-9ee8-6890262068b1"
 					(reference "#PWR0820")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 238.76 151.13 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f00b487c-fde3-400f-9c1d-2cd786ce0f7e")
+		(property "Reference" "C807"
+			(at 238.76 143.51 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "56pF"
+			(at 238.76 146.05 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 242.57 150.1648 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 238.76 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 238.76 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "30c345bf-e9d4-4419-8093-187afc787004")
+		)
+		(pin "1"
+			(uuid "55cf0b91-4f1d-4009-a0bf-b9e115d56c15")
+		)
+		(instances
+			(project "skimmer"
+				(path "/03ccc822-2fac-4029-af97-539e9460fe35/78040a9f-eb63-4e6f-9b4c-e5f6d1277205/8274a7bf-2f61-455e-9ee8-6890262068b1"
+					(reference "C807")
 					(unit 1)
 				)
 			)
