@@ -9,6 +9,222 @@
 		(comment 1 "First draft: not reviewed")
 	)
 	(lib_symbols
+		(symbol "Connector_Generic:Conn_01x04"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "J"
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x04"
+			(at 0 -7.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "connector"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Conn_01x04_1_1"
+			(rectangle
+				(start -1.27 3.81)
+				(end 1.27 -6.35)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 2.667)
+				(end 0 2.413)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -2.413)
+				(end 0 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -4.953)
+				(end 0 -5.207)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 2.54 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 3.81)
+				(name "Pin_3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -5.08 0)
+				(length 3.81)
+				(name "Pin_4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
 		(symbol "Connector_Generic:Conn_02x07_Odd_Even"
 			(pin_names
 				(offset 1.016)
@@ -31412,10 +31628,19 @@
 		)
 	)
 	(no_connect (at 190.5 165.1) (uuid "fb971733-7f3a-4f68-a233-c2e2f9813f1f"))
-	(no_connect (at 190.5 187.96) (uuid "30d5b9fb-8a7c-4556-a7e9-aca4866e8a76"))
-	(no_connect (at 190.5 190.5) (uuid "67e07cc2-dc93-400b-b5f5-e10b81eba507"))
 	(no_connect (at 464.82 160.02) (uuid "7cdad051-6810-4d26-b3a0-812132ef43d9"))
 	(no_connect (at 464.82 187.96) (uuid "581ca9e6-fbaa-48df-9352-8df852b75b15"))
 	(no_connect (at 464.82 190.5) (uuid "7b284dd7-8d89-4da8-9708-92bff5f813a3"))
 	(no_connect (at 464.82 177.8) (uuid "d77269a7-fd69-4fc2-aba7-f0f87f2e066c"))
+	(global_label "LORA_TX" (shape bidirectional) (at 190.5 187.96 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "22ed307d-c510-4f69-b7ec-9ea627c80817"))
+	(global_label "LORA_RX" (shape bidirectional) (at 190.5 190.5 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "d1dd3896-f428-48d5-affe-c36a9bb0262e"))
+	(symbol (lib_id "Connector_Generic:Conn_01x04") (at 35.56 25.4 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "08ecd547-7699-4c08-bc48-2a41ee77fba7") (property "Reference" "J302" (at 35.56 22.86 0) (effects (font (size 1.27 1.27)))) (property "Value" "LoRa UART: 3V3 TX RX GND" (at 35.56 27.939999999999998 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical" (at 35.56 25.4 0) (hide yes) (effects (font (size 1.27 1.27)))) (property "LCSC" "C124378" (at 35.56 25.4 0) (hide yes) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "2d554207-a2ba-4e5a-9482-0f800182f796")) (pin "2" (uuid "f2869dd5-9486-4ddd-bcf4-9af80a70c8c2")) (pin "3" (uuid "98049e1b-7fe5-48b7-8750-0ad52945847a")) (pin "4" (uuid "336d7eb5-5269-400a-bc65-150424a1080a")) (instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/58fc8cdf-7a79-44ea-93f2-136cccdbf058" (reference "J302") (unit 1)))))
+	(wire (pts (xy 30.48 22.86) (xy 27.94 22.86)) (stroke (width 0) (type default)) (uuid "7af0be7a-4a3f-4613-a437-8be10612d641"))
+	(symbol (lib_id "power:+3V3") (at 27.94 22.86 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "df8cc6f6-2818-417e-b500-a58afeb5f0fb") (property "Reference" "#PWR381" (at 27.94 20.32 0) (hide yes) (effects (font (size 1.27 1.27)))) (property "Value" "+3V3" (at 27.94 25.4 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 27.94 22.86 0) (hide yes) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "7daca7d3-05bf-4971-84cb-3c6cb0bf5720")) (instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/58fc8cdf-7a79-44ea-93f2-136cccdbf058" (reference "#PWR381") (unit 1)))))
+	(wire (pts (xy 30.48 25.4) (xy 27.94 25.4)) (stroke (width 0) (type default)) (uuid "1b4b9fdd-8389-4b93-8da9-cc65399eb437"))
+	(global_label "LORA_TX" (shape bidirectional) (at 27.94 25.4 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "cc255833-c864-4ba0-97e4-26a47ebf413d"))
+	(wire (pts (xy 30.48 27.94) (xy 27.94 27.94)) (stroke (width 0) (type default)) (uuid "f9c6fd71-da51-411c-815d-03cb121923b8"))
+	(global_label "LORA_RX" (shape bidirectional) (at 27.94 27.94 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "6c08d36d-1900-463c-b6a4-a0adfd96736f"))
+	(wire (pts (xy 30.48 30.48) (xy 27.94 30.48)) (stroke (width 0) (type default)) (uuid "4b717ce3-f294-439e-a250-2f61ae2f90ab"))
+	(symbol (lib_id "power:GND") (at 27.94 30.48 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "b7342887-b50b-4928-b2ef-b9496a065a66") (property "Reference" "#PWR382" (at 27.94 27.94 0) (hide yes) (effects (font (size 1.27 1.27)))) (property "Value" "GND" (at 27.94 33.02 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 27.94 30.48 0) (hide yes) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "2774a371-27af-433a-936c-55bfdb74cd27")) (instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/58fc8cdf-7a79-44ea-93f2-136cccdbf058" (reference "#PWR382") (unit 1)))))
 )
