@@ -1,0 +1,774 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "7803c234-804c-4fc2-832b-5ecd1596f93d")
+	(paper "A4" portrait)
+	(title_block
+		(title "Skimmer")
+		(date "2026-12-08")
+		(rev "0")
+		(company "Avionics @ Carnegie Mellon Rocket Command")
+		(comment 1 "Designed by Avionics @ CMRC")
+	)
+	(lib_symbols
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(rectangle
+		(start 22 74)
+		(end 188 144)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 0 0 255 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "1e03b07b-73ba-47f4-9f07-9c930b032675")
+	)
+	(rectangle
+		(start 22 152)
+		(end 188 180)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 0 0 255 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "38e5712c-7cba-42d4-82e8-20919601b446")
+	)
+	(rectangle
+		(start 22 19)
+		(end 188 65)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 0 0 255 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "9d4ee50b-42ad-495c-89b7-9fcbad6d3b41")
+	)
+	(text "Supply flags mark external power connections pending integration with the power sheet."
+		(exclude_from_sim no)
+		(at 24 208 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1ede2565-e2a4-4a97-b3d1-d10ca5686f21")
+	)
+	(text "J3 and J4 supply 5 V to Pelican devices. Each PHY requires its own FPGA ULPI host interface."
+		(exclude_from_sim no)
+		(at 24 194 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2f735a3b-202c-46d6-bf90-82d56d8db573")
+	)
+	(text "Power and Chassis"
+		(exclude_from_sim no)
+		(at 28 159 0)
+		(effects
+			(font
+				(size 1.85 1.85)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "33919b96-e6b8-4958-af31-b00460a65ee9")
+	)
+	(text "Pelican USB-C Ports"
+		(exclude_from_sim no)
+		(at 28 82 0)
+		(effects
+			(font
+				(size 2.3 2.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "6bcf8657-2f63-4e3c-86bf-443e796f7bd9")
+	)
+	(text "J5 feeds USB_PD_CHG_IN. Connect it to a regulated 4S charger with a board-off interlock."
+		(exclude_from_sim no)
+		(at 24 201 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f0d332ed-8942-4236-86f0-34e7127ea2b2")
+	)
+	(text "Charging"
+		(exclude_from_sim no)
+		(at 28 26 0)
+		(effects
+			(font
+				(size 2.3 2.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "f3a05890-deac-4c5b-ab0c-334ea3e7ee8b")
+	)
+	(global_label "CHASSIS"
+		(shape passive)
+		(at 111.76 163.83 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "07678e32-fc7a-4809-a11a-1776fd0e1b3b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 111.76 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "3V3_IO"
+		(shape passive)
+		(at 55.88 163.83 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6cce64bf-9657-42e3-ba82-a1eb4f9a1950")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 55.88 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 34.29 163.83 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b7209549-9c76-49d3-9458-c1a9fd28f48f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 34.29 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "5V_USB_HOST"
+		(shape passive)
+		(at 83.82 163.83 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d78cedc7-e6cd-4d49-99c9-89f842678182")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 83.82 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 83.82 163.83 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "08fb0368-90d4-4b68-a588-32b03bf02874")
+		(property "Reference" "#FLG1403"
+			(at 83.82 165.735 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 83.82 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 83.82 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 83.82 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 83.82 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2c226c7a-7018-4b5d-87f5-eb6e9dcc1681")
+		)
+		(instances
+			(project "skimmer"
+				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/05d3ebc6-c1ee-44b2-ac57-bd9dc2f55d0e"
+					(reference "#FLG1403")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 34.29 163.83 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "116af044-af65-4fa9-918f-fd087f5f9da9")
+		(property "Reference" "#FLG1401"
+			(at 34.29 165.735 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 34.29 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 34.29 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 34.29 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 34.29 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7366e903-6265-4179-a093-ddf70a18db44")
+		)
+		(instances
+			(project "skimmer"
+				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/05d3ebc6-c1ee-44b2-ac57-bd9dc2f55d0e"
+					(reference "#FLG1401")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 55.88 163.83 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5700a588-2493-41fc-a827-61e0e20a86aa")
+		(property "Reference" "#FLG1402"
+			(at 55.88 165.735 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 55.88 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 55.88 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.88 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 55.88 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "811a2d0c-f1a2-49b7-bab4-4a5840547916")
+		)
+		(instances
+			(project "skimmer"
+				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/05d3ebc6-c1ee-44b2-ac57-bd9dc2f55d0e"
+					(reference "#FLG1402")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 111.76 163.83 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e5b9a2ac-195d-4c45-b43b-80a35d6f2ab2")
+		(property "Reference" "#FLG1404"
+			(at 111.76 165.735 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 111.76 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 111.76 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 111.76 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 111.76 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5288d86e-3342-4e3f-82b9-d498f0f372ed")
+		)
+		(instances
+			(project "skimmer"
+				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/05d3ebc6-c1ee-44b2-ac57-bd9dc2f55d0e"
+					(reference "#FLG1404")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet
+		(at 108 110)
+		(size 73 23)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 242 174 92 0.48)
+		)
+		(uuid "38e2c911-7597-4e40-a4d5-10e3105e2d3a")
+		(property "Sheetname" "Pelican B USB-C"
+			(at 110.54 108.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "usb_b_skimmer.kicad_sch"
+			(at 110.54 136.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(instances
+			(project "skimmer"
+				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/05d3ebc6-c1ee-44b2-ac57-bd9dc2f55d0e"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 29 110)
+		(size 73 23)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 242 174 92 0.48)
+		)
+		(uuid "6be8edc4-ff00-46da-8965-c1f043164b54")
+		(property "Sheetname" "Pelican A USB-C"
+			(at 31.54 108.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "usb_skimmer.kicad_sch"
+			(at 31.54 135.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(instances
+			(project "skimmer"
+				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/05d3ebc6-c1ee-44b2-ac57-bd9dc2f55d0e"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 29 32)
+		(size 152 23)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 112 112 231 0.5)
+		)
+		(uuid "bce663e8-7953-4a34-abae-a8afc04e778b")
+		(property "Sheetname" "USB-C Charging"
+			(at 31.54 30.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "usb_charge_skimmer.kicad_sch"
+			(at 31.54 57.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(instances
+			(project "skimmer"
+				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/05d3ebc6-c1ee-44b2-ac57-bd9dc2f55d0e"
+					(page "5")
+				)
+			)
+		)
+	)
+	(embedded_fonts no)
+)

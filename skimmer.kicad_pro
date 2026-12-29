@@ -470,6 +470,7 @@
       "pin_to_pin": "warning",
       "power_pin_not_driven": "ignore",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -517,8 +518,8 @@
     "meta": {
       "version": 5
     },
-    "net_colors": null,
-    "netclass_assignments": null,
+    "net_colors": {},
+    "netclass_assignments": {},
     "netclass_patterns": []
   },
   "pcbnew": {
@@ -899,17 +900,78 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "pelican.kicad_sch",
-        "name": "pelican",
+        "filename": "skimmer.kicad_sch",
+        "name": "skimmer",
         "uuid": "03ccc822-2fac-4029-af97-539e9460fe35"
       }
     ],
+    "used_designators": "R501-534,J501,#PWR501-561,L501-505,D501-502,C501-532,F501,U501,U505-506,TP501-502,,#PWR401-402,#PWR801-837,#PWR1001,C401,C801-807,FL1001,IC801,J1001,R801-803,U401,U801,Y801,U101-102,U601-602,U901-902,Q101,Q601,Q901,T901,D901,L901-906,#PWR101-104,#PWR601-604,#PWR901-921,C901-921,R901-904",
     "variants": []
   },
   "sheets": [
     [
       "0e579e83-9566-4efa-8aa8-4c2586e4e390",
-      "skimmer"
+      "Root"
+    ],
+    [
+      "05d3ebc6-c1ee-44b2-ac57-bd9dc2f55d0e",
+      "/USB/"
+    ],
+    [
+      "38e2c911-7597-4e40-a4d5-10e3105e2d3a",
+      "/USB/Pelican B USB-C/"
+    ],
+    [
+      "6be8edc4-ff00-46da-8965-c1f043164b54",
+      "/USB/Pelican A USB-C/"
+    ],
+    [
+      "bce663e8-7953-4a34-abae-a8afc04e778b",
+      "/USB/USB-C Charging/"
+    ],
+    [
+      "58fc8cdf-7a79-44ea-93f2-136cccdbf058",
+      "/FPGA/"
+    ],
+    [
+      "78040a9f-eb63-4e6f-9b4c-e5f6d1277205",
+      "/RF/"
+    ],
+    [
+      "03d12e5d-36a3-4525-a472-be0e04550257",
+      "/RF/power amp/"
+    ],
+    [
+      "8274a7bf-2f61-455e-9ee8-6890262068b1",
+      "/RF/AD9364/"
+    ],
+    [
+      "b1d5b9ff-db68-4be1-8532-79e19e8788cc",
+      "/RF/Bandpass/"
+    ],
+    [
+      "babcc38a-4e7c-4eac-b924-d6c9c57b3fa6",
+      "/Ethernet/"
+    ],
+    [
+      "0a27bf4c-b13b-445c-8013-d8199f3a8b5a",
+      "/Ethernet/ETH_DAC_TX/"
+    ],
+    [
+      "1468c5e2-f30d-407a-876e-8bba46f9a682",
+      "/Ethernet/ETH_PELICAN_A/"
+    ],
+    [
+      "a8f2d856-cb75-4dcd-84ab-15673b242053",
+      "/Ethernet/ETH_PELICAN_B/"
+    ],
+    [
+      "bd206d21-a9e0-44fd-ab8d-d76e1752ebe0",
+      "/Power/"
+    ],
+    [
+      "e389ce2e-7814-4405-8286-384b356e98e5",
+      "/SPIflash/"
     ]
   ],
   "text_variables": {},
