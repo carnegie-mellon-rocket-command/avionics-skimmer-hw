@@ -6,7 +6,6 @@
 	(lib (name "J_HR911105A") (type "KiCad") (uri "${KIPRJMOD}/libraries/J_HR911105A/footprints.pretty") (options "") (descr ""))
 	(lib (name "J_KF128-2.54-2P") (type "KiCad") (uri "${KIPRJMOD}/libraries/J_KF128-2.54-2P/footprints.pretty") (options "") (descr ""))
 	(lib (name "J_USB4105-GF-A") (type "KiCad") (uri "${KIPRJMOD}/libraries/J_USB4105-GF-A/footprints.pretty") (options "") (descr ""))
-	(lib (name "J_XT30PW") (type "KiCad") (uri "${KIPRJMOD}/libraries/J_XT30PW/footprints.pretty") (options "") (descr ""))
 	(lib (name "L_FXL1040-100") (type "KiCad") (uri "${KIPRJMOD}/libraries/L_FXL1040-100/footprints.pretty") (options "") (descr ""))
 	(lib (name "L_MWSA1003S-4R7") (type "KiCad") (uri "${KIPRJMOD}/libraries/L_MWSA1003S-4R7/footprints.pretty") (options "") (descr ""))
 	(lib (name "L_XR0908SQ-40N") (type "KiCad") (uri "${KIPRJMOD}/libraries/L_XR0908SQ-40N/footprints.pretty") (options "") (descr ""))

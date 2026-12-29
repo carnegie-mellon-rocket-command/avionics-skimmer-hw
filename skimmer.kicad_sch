@@ -241,7 +241,7 @@
 		(pin "AD_SPI_DO" bidirectional (at 160.02 116.84 180) (uuid "69201d51-993e-49df-b285-b7ce21f76705") (effects (font (size 1.27 1.27)) (justify left)))
 		(pin "AD_TXNRX" bidirectional (at 160.02 119.38 180) (uuid "0fd5820a-bed6-4d34-a692-072d349de1d8") (effects (font (size 1.27 1.27)) (justify left)))
 		(pin "AD_TX_FRAME" bidirectional (at 160.02 121.92 180) (uuid "e74e487a-66b8-4c3b-84dd-75da0a0c2fd9") (effects (font (size 1.27 1.27)) (justify left)))
-		(pin "PA_EN" bidirectional (at 160.02 124.46 180) (uuid "1f11fed4-4454-40f1-9f4b-02aa583abe80") (effects (font (size 1.27 1.27)) (justify left)))
+		(pin "PA_EN" bidirectional (at 160.02 124.46 180) (uuid "b74d49ba-f387-4d4f-afb7-55a4a711ebae") (effects (font (size 1.27 1.27)) (justify left)))
 		(instances
 			(project "skimmer"
 				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390"
@@ -666,13 +666,13 @@
 	(label "PA_EN" (at 241.3 162.56 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "55c3845a-ae7b-4e92-8533-3540769d9070"))
 	(wire (pts (xy 241.3 165.1) (xy 243.84 165.1)) (stroke (width 0) (type default)) (uuid "28d5ad93-be3b-4391-b784-36b0e362f2d8"))
 	(label "PWR_GOOD" (at 241.3 165.1 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "553492a6-dea5-4849-b52e-f79089acbb41"))
-	(sheet (at 160.02 160.02) (size 30.48 12.7) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (stroke (width 0.15) (type solid)) (fill (color 0 0 0 0.0)) (uuid "67670421-8b5d-48e6-b9f4-0098bc441b9a")
+	(sheet (at 160.02 160.02) (size 30.48 12.7) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (stroke (width 0.15) (type solid)) (fill (color 0 0 0 0.0)) (uuid "44bbe9af-9933-4182-b04a-ff6124bfcc8f")
 		(property "Sheetname" "Battery" (at 160.02 159.32000000000002 0) (effects (font (size 1.27 1.27)) (justify left bottom)))
 		(property "Sheetfile" "schematics/battery.kicad_sch" (at 160.02 173.32 0) (effects (font (size 1.27 1.27)) (justify left top)))
 		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390" (page "17"))))
 	)
-	(wire (pts (xy 157.48 124.46) (xy 160.02 124.46)) (stroke (width 0) (type default)) (uuid "066c251c-7515-4001-a373-df76a6e59158"))
-	(label "PA_EN" (at 157.48 124.46 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "6e9e12d6-5394-4c40-bd28-9a9cd4a2fe0b"))
+	(wire (pts (xy 157.48 124.46) (xy 160.02 124.46)) (stroke (width 0) (type default)) (uuid "6eb6bc8d-3e17-44ca-b636-b8a00f951cdd"))
+	(label "PA_EN" (at 157.48 124.46 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "e3a178f8-c35f-4b9e-9de3-167ce8452c53"))
 	(sheet_instances
 		(path "/"
 			(page "1")

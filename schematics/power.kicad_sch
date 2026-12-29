@@ -4243,16 +4243,6 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 85.09) (xy 190.5 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5a5730b1-ba11-4980-a5a0-e0d0b7bd7290")
-	)
-	(wire
-		(pts
 			(xy 287.02 105.41) (xy 288.29 105.41)
 		)
 		(stroke
@@ -4800,16 +4790,6 @@
 			(type default)
 		)
 		(uuid "8f009218-2857-44f7-851f-959b7200f05f")
-	)
-	(wire
-		(pts
-			(xy 190.5 85.09) (xy 190.5 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8f26acbb-8cd5-435c-9807-85f0a8ab3bef")
 	)
 	(wire
 		(pts
@@ -8254,87 +8234,6 @@
 			(project "skimmer"
 				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
 					(reference "R519")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x02")
-		(at 184.15 82.55 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "38bec7ae-7b91-4500-8b23-541250dcb71f")
-		(property "Reference" "J501"
-			(at 182.118 90.424 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "XT30"
-			(at 182.118 88.392 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "J_XT30PW:XT30PW-M_pin1_positive"
-			(at 184.15 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 184.15 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 184.15 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C431092" (at 184.15 82.55 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(pin "1"
-			(uuid "30ec6cf6-22be-481d-ae16-25e34bfc62bd")
-		)
-		(pin "2"
-			(uuid "f6105136-5d44-4078-b306-fc3ce9e41257")
-		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "J501")
 					(unit 1)
 				)
 			)
@@ -18233,5 +18132,5 @@
 			)
 		)
 	)
-	(global_label "BATT_NEG" (shape bidirectional) (at 190.5 86.36 270) (effects (font (size 1.27 1.27)) (justify right)) (uuid "7ce8dfa6-8c2c-4df5-8352-384afcb0b779"))
+	(global_label "BATT_POS" (shape bidirectional) (at 189.23 82.55 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "d02eee2b-f635-44c0-81e1-984de6aa74c3"))
 )

@@ -5,7 +5,6 @@
 	(lib (name "J_HR911105A") (type "KiCad") (uri "${KIPRJMOD}/libraries/J_HR911105A/J_HR911105A.kicad_sym") (options "") (descr ""))
 	(lib (name "J_KF128-2.54-2P") (type "KiCad") (uri "${KIPRJMOD}/libraries/J_KF128-2.54-2P/J_KF128-2.kicad_sym") (options "") (descr ""))
 	(lib (name "J_USB4105-GF-A") (type "KiCad") (uri "${KIPRJMOD}/libraries/J_USB4105-GF-A/J_USB4105-GF-A.kicad_sym") (options "") (descr ""))
-	(lib (name "J_XT30PW") (type "KiCad") (uri "${KIPRJMOD}/libraries/J_XT30PW/J_XT30PW.kicad_sym") (options "") (descr ""))
 	(lib (name "L_FXL1040-100") (type "KiCad") (uri "${KIPRJMOD}/libraries/L_FXL1040-100/L_FXL1040-100.kicad_sym") (options "") (descr ""))
 	(lib (name "L_MWSA1003S-4R7") (type "KiCad") (uri "${KIPRJMOD}/libraries/L_MWSA1003S-4R7/L_MWSA1003S-4R7.kicad_sym") (options "") (descr ""))
 	(lib (name "L_XR0908SQ-40N") (type "KiCad") (uri "${KIPRJMOD}/libraries/L_XR0908SQ-40N/L_XR0908SQ-40N.kicad_sym") (options "") (descr ""))
