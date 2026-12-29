@@ -54,4 +54,6 @@
   (fp_line (start 1.9812 1.9812) (end 1.9812 -1.9812) (layer F.Fab) (width 0.1524))
   (fp_line (start 1.9812 -1.9812) (end -1.9812 -1.9812) (layer F.Fab) (width 0.1524))
   (fp_line (start -1.9812 -1.9812) (end -1.9812 1.9812) (layer F.Fab) (width 0.1524))
+  (model "${KIPRJMOD}/ExternalSymbolsUsed/ADP1755ACPZ-R7/ADP1755ACPZ-R7.step"
+    (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
 )

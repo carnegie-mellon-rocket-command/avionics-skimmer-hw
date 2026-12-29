@@ -1020,6 +1020,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C97521" (at 133.35 85.09 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "7"
 			(uuid "ff2a61be-fbd9-47c5-a3ab-59132171e0a3")
 		)
@@ -1165,7 +1166,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 149.5552 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -1198,6 +1199,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C1525" (at 148.59 74.93 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "9530050c-b384-41d5-9d1a-5022ed47f737")
 		)

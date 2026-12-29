@@ -1,9 +1,0 @@
-EESchema-DOCLIB  Version 2.0
-#
-$CMP AD9364BBCZ
-D Analog Devices AD9364BBCZ, RF Transceiver IC 70MHz to 6000MHz 144-Pin CSPBGA
-K
-F https://www.mouser.com/datasheet/2/609/AD9364-1502560.pdf
-$ENDCMP
-#
-#End Doc Library

@@ -5702,7 +5702,8 @@
 		)
 		(uuid "0d509854-37f6-42fd-bca3-0c50cefce4e8")
 	)
-	(label "VBAT_PROT"
+	(global_label "VSYS"
+		(shape bidirectional)
 		(at 99.06 106.68 0)
 		(effects
 			(font
@@ -5712,7 +5713,8 @@
 		)
 		(uuid "1b7bf691-f94e-4b31-9666-55d0e85a159b")
 	)
-	(label "VBAT_PROT"
+	(global_label "VSYS"
+		(shape bidirectional)
 		(at 213.36 186.69 180)
 		(effects
 			(font
@@ -5732,7 +5734,8 @@
 		)
 		(uuid "2204a60d-95f3-4059-bcd2-d75308914a3c")
 	)
-	(label "VBAT_PROT"
+	(global_label "VSYS"
+		(shape bidirectional)
 		(at 223.52 106.68 180)
 		(effects
 			(font
@@ -5752,7 +5755,8 @@
 		)
 		(uuid "28c6cc7f-4c8a-4408-936e-35bb025404d7")
 	)
-	(label "+12V_PA"
+	(global_label "+12V_PA"
+		(shape bidirectional)
 		(at 95.25 146.05 0)
 		(effects
 			(font
@@ -5842,7 +5846,8 @@
 		)
 		(uuid "610c69cb-e716-4e6a-8345-1f7cc33095fe")
 	)
-	(label "VBAT_PROT"
+	(global_label "VSYS"
+		(shape bidirectional)
 		(at 91.44 186.69 0)
 		(effects
 			(font
@@ -5922,7 +5927,8 @@
 		)
 		(uuid "cfff3121-3ecd-40ec-bf6c-eb8117db6bc0")
 	)
-	(label "VBAT_PROT"
+	(global_label "VBAT_PROT"
+		(shape bidirectional)
 		(at 250.19 82.55 0)
 		(effects
 			(font
@@ -6114,7 +6120,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 163.83 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -6147,6 +6153,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C19702" (at 163.83 49.53 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "6e932374-0b6d-4f26-82c1-f40b02b30929")
 		)
@@ -6273,7 +6280,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_TO_SOT_SMD:TO-252-2"
 			(at 208.28 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -6306,6 +6313,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C513222" (at 210.82 80.01 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "2"
 			(uuid "5f98ddbc-2254-4e85-9c40-aec928c20cc2")
 		)
@@ -6355,7 +6363,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 199.39 120.142 90)
 			(hide yes)
 			(show_name no)
@@ -6388,6 +6396,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C25741" (at 199.39 121.92 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "4da4df02-d706-4599-b438-4fd18378ebeb")
 		)
@@ -6512,7 +6521,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "L_MWSA1003S-4R7:IND-SMD_L11.5-W10.0_SMMS1050"
 			(at 119.38 226.06 0)
 			(hide yes)
 			(show_name no)
@@ -6545,6 +6554,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C19267552" (at 119.38 226.06 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "2"
 			(uuid "debe8450-baa1-4150-b976-b6a53442a2d6")
 		)
@@ -6669,7 +6679,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
 			(at 313.69 107.188 90)
 			(hide yes)
 			(show_name no)
@@ -6702,6 +6712,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C7419996" (at 313.69 105.41 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "32002fcd-58de-4e35-9c7f-853542127785")
 		)
@@ -6748,7 +6759,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 98.298 203.2 90)
 			(hide yes)
 			(show_name no)
@@ -6781,6 +6792,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C25741" (at 96.52 203.2 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "8ad43abb-158a-41f4-b865-382e2490e513")
 		)
@@ -6829,7 +6841,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 132.08 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -6862,6 +6874,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C1525" (at 132.08 140.97 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "4a6ec8f2-b279-4f04-aedb-c65737286777")
 		)
@@ -6911,7 +6924,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 201.93 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -6944,6 +6957,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C98192" (at 201.93 189.23 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "5367b260-9b17-459e-9a8d-c119fc4f1c21")
 		)
@@ -6992,7 +7006,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 302.26 210.82 0)
 			(hide yes)
 			(show_name no)
@@ -7025,6 +7039,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C106996" (at 302.26 210.82 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "0903b464-ad44-48bb-bcfb-f930bc204029")
 		)
@@ -7461,7 +7476,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 138.43 122.682 90)
 			(hide yes)
 			(show_name no)
@@ -7494,6 +7509,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C122548" (at 138.43 124.46 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "6925cd9a-4b18-4bd3-a423-62d2f5223f2f")
 		)
@@ -7542,7 +7558,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 299.72 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -7575,6 +7591,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C45783" (at 299.72 107.95 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "c200833a-f138-4b79-ad0b-78cbdcdfa5df")
 		)
@@ -7621,7 +7638,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 290.322 170.18 90)
 			(hide yes)
 			(show_name no)
@@ -7654,6 +7671,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C25741" (at 292.1 170.18 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "72e4fb67-71a5-4dc8-a796-08576691c2b9")
 		)
@@ -7700,7 +7718,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 129.54 202.692 90)
 			(hide yes)
 			(show_name no)
@@ -7733,6 +7751,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C122548" (at 129.54 204.47 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "a675adce-e6e0-42a3-933d-4c3075a16180")
 		)
@@ -8048,6 +8067,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C2693497" (at 267.97 154.94 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "3"
 			(uuid "bc8bee76-85d8-4cfc-b89f-ce6ffd530e98")
 		)
@@ -8190,7 +8210,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 292.862 209.55 90)
 			(hide yes)
 			(show_name no)
@@ -8223,6 +8243,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C2998095" (at 294.64 209.55 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "216d4d09-6e07-45b3-b9da-87b94d052a45")
 		)
@@ -8270,7 +8291,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "J_XT30PW:XT30PW-M_pin1_positive"
 			(at 184.15 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -8303,6 +8324,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C431092" (at 184.15 82.55 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "30ec6cf6-22be-481d-ae16-25e34bfc62bd")
 		)
@@ -8351,7 +8373,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 300.99 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -8384,6 +8406,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C45783" (at 300.99 196.85 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "5ea46ee7-e271-4b0e-b72c-614260d106c8")
 		)
@@ -8430,7 +8453,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 133.858 215.9 90)
 			(hide yes)
 			(show_name no)
@@ -8463,6 +8486,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C17168" (at 132.08 215.9 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "dedcd6d6-6d22-414e-a217-32466d841f87")
 		)
@@ -8509,7 +8533,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
 			(at 312.42 149.098 90)
 			(hide yes)
 			(show_name no)
@@ -8542,6 +8566,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C7419996" (at 312.42 147.32 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "ab96b5b8-9073-475c-af82-42829e9b1c1a")
 		)
@@ -8666,7 +8691,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 248.412 125.73 90)
 			(hide yes)
 			(show_name no)
@@ -8699,6 +8724,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C25741" (at 250.19 125.73 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "38dc21da-b5b5-4aaa-8f88-3172e3f37d16")
 		)
@@ -8748,7 +8774,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 212.09 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -8781,6 +8807,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C98192" (at 212.09 109.22 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "a8d2cf9e-fb55-40fc-abd2-efd2b715e8bb")
 		)
@@ -8829,7 +8856,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 243.84 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -8862,6 +8889,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C13585" (at 243.84 80.01 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "dba2fd30-918e-4df9-8bb6-0d3e43162b74")
 		)
@@ -8963,7 +8991,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -8990,7 +9018,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 184.15 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -9145,7 +9173,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 136.398 165.1 90)
 			(hide yes)
 			(show_name no)
@@ -9178,6 +9206,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C3013189" (at 134.62 165.1 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "0015a487-65e8-40e9-95de-795185465897")
 		)
@@ -9224,7 +9253,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "L_FXL1040-100:IND-SMD_L11.5-W10.0_FXL1040"
 			(at 127 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -9257,6 +9286,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C475915" (at 127 146.05 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "2"
 			(uuid "74f1d713-6846-4734-9ccd-c2578f3d66d6")
 		)
@@ -9303,7 +9333,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 153.162 58.42 90)
 			(hide yes)
 			(show_name no)
@@ -9336,6 +9366,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C25759" (at 154.94 58.42 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "ab43b0b4-670b-4393-9c64-853398ff4575")
 		)
@@ -9620,7 +9651,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 124.46 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -9653,6 +9684,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C1525" (at 124.46 220.98 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "7cf4d301-160e-4b75-b1be-5e9f1affa58b")
 		)
@@ -9701,7 +9733,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 219.71 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -9734,6 +9766,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C2932744" (at 219.71 78.74 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "16e6cfba-d7ec-4165-98f2-92eb8e02280f")
 		)
@@ -9861,7 +9894,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 308.61 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -9894,6 +9927,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C45783" (at 308.61 107.95 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "d31c59dc-5e36-4d35-ac2f-715925bfb33c")
 		)
@@ -9940,7 +9974,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 94.742 115.57 90)
 			(hide yes)
 			(show_name no)
@@ -9973,6 +10007,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C25741" (at 96.52 115.57 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "68c5a125-77b5-4f80-b967-ebe23d7044aa")
 		)
@@ -10021,7 +10056,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 249.5837 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -10054,6 +10089,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C19702" (at 249.5837 149.86 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "8aa8e9c9-6f69-421d-8558-31a4a672f56a")
 		)
@@ -10258,7 +10294,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 250.8537 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -10291,6 +10327,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C19702" (at 250.8537 107.95 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "d128580e-3227-4772-9d85-9dc1fac094e8")
 		)
@@ -10483,7 +10520,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "150uF"
+		(property "Value" "22uF"
 			(at 114.554 150.876 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10494,7 +10531,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 113.03 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -10527,6 +10564,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C12891" (at 113.03 148.59 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "075cf180-7bac-435a-a5e5-8eb52e2dfdbb")
 		)
@@ -10730,7 +10768,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 116.332 236.22 90)
 			(hide yes)
 			(show_name no)
@@ -10763,6 +10801,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C11702" (at 118.11 236.22 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "9be856c5-3855-4669-9128-986598328cbc")
 		)
@@ -10811,7 +10850,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 252.1237 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -10844,6 +10883,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C19702" (at 252.1237 196.85 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "1e91daf6-0425-482d-b4cc-c953eccc4e14")
 		)
@@ -10892,7 +10932,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 123.19 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -10925,6 +10965,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C14663" (at 123.19 109.22 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "7b22b174-fdf6-47e3-bf33-dc5e47fbab40")
 		)
@@ -10971,7 +11012,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 98.298 214.63 90)
 			(hide yes)
 			(show_name no)
@@ -11004,6 +11045,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C2909313" (at 96.52 214.63 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "5595a310-2592-44ac-b82d-e2bd1da6e737")
 		)
@@ -11286,7 +11328,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 292.862 217.17 90)
 			(hide yes)
 			(show_name no)
@@ -11319,6 +11361,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C25741" (at 294.64 217.17 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "fc9d08ef-9ee9-4993-9911-ffdbf182b3d1")
 		)
@@ -11340,7 +11383,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -11368,7 +11411,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 198.12 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -11446,7 +11489,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 298.45 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -11479,6 +11522,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C45783" (at 298.45 149.86 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "beafabb8-c6c8-4fd4-9a2f-a99bc15073d1")
 		)
@@ -11605,7 +11649,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 291.592 128.27 90)
 			(hide yes)
 			(show_name no)
@@ -11638,6 +11682,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C25741" (at 293.37 128.27 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "55d34061-422f-4839-beba-329ab92d8c08")
 		)
@@ -11762,7 +11807,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 186.69 202.692 90)
 			(hide yes)
 			(show_name no)
@@ -11795,6 +11840,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C25077" (at 186.69 204.47 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "6d850024-e8ac-4fba-87a2-2cd6311cb76e")
 		)
@@ -11974,6 +12020,7 @@
 				(justify bottom)
 			)
 		)
+		(property "LCSC" "C403695" (at 128.27 57.15 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "731f4c7d-e4e1-4028-9f33-a0b9347fb3f4")
 		)
@@ -12144,7 +12191,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
 			(at 99.06 227.838 90)
 			(hide yes)
 			(show_name no)
@@ -12177,6 +12224,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C7467248" (at 99.06 226.06 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "4b3e1bfe-2a58-4c8c-9406-9fa68e2a1616")
 		)
@@ -12223,7 +12271,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 102.362 60.96 90)
 			(hide yes)
 			(show_name no)
@@ -12256,6 +12304,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C25741" (at 104.14 60.96 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "a761ecdc-9a65-4781-bbfe-13c2dd1e7e10")
 		)
@@ -12304,7 +12353,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 299.72 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -12337,6 +12386,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C106996" (at 299.72 163.83 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "7ced4256-af19-4b97-accd-a3c4412b321e")
 		)
@@ -12544,7 +12594,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 180.34 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -12577,6 +12627,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C15849" (at 180.34 116.84 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "32d3bf66-a0f8-48bb-8154-3b9bd92560de")
 		)
@@ -12623,7 +12674,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 136.398 157.48 90)
 			(hide yes)
 			(show_name no)
@@ -12656,6 +12707,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C25741" (at 134.62 157.48 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "cbb13fb6-f7a1-4d81-bbb2-5a425e89d855")
 		)
@@ -12704,7 +12756,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 97.79 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -12737,6 +12789,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C19702" (at 97.79 44.45 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "3c428d04-a07f-4cfc-8512-b2c34a058419")
 		)
@@ -12783,7 +12836,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 125.222 237.49 90)
 			(hide yes)
 			(show_name no)
@@ -12816,6 +12869,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C25741" (at 127 237.49 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "73d84760-f1cc-4d09-aa81-32e6aaa749ba")
 		)
@@ -12862,7 +12916,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 249.682 214.63 90)
 			(hide yes)
 			(show_name no)
@@ -12895,6 +12949,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C25741" (at 251.46 214.63 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "fd0780cb-741b-46f8-bbb2-b0004685325f")
 		)
@@ -12943,7 +12998,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 307.34 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -12976,6 +13031,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C45783" (at 307.34 149.86 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "dd2c6ea5-38a0-4162-bd60-04d049fdafb5")
 		)
@@ -13260,7 +13316,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 171.45 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -13293,6 +13349,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C15849" (at 171.45 194.31 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "209bee38-d3a7-4715-ba9d-88c968d4a9f8")
 		)
@@ -13574,6 +13631,7 @@
 				(justify bottom)
 			)
 		)
+		(property "LCSC" "C2876600" (at 160.02 124.46 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "2"
 			(uuid "4760e24f-b927-40a9-b1b7-7cee73c23364")
 		)
@@ -13656,7 +13714,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 247.142 167.64 90)
 			(hide yes)
 			(show_name no)
@@ -13689,6 +13747,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C25741" (at 248.92 167.64 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "87967feb-3bfd-4cdc-aeba-a71feb01a3ef")
 		)
@@ -13848,6 +13907,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C2693497" (at 270.51 201.93 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "3"
 			(uuid "b775288c-64fd-4898-b4fe-0f96d7551b60")
 		)
@@ -14233,7 +14293,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 209.042 68.58 90)
 			(hide yes)
 			(show_name no)
@@ -14266,6 +14326,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C25744" (at 210.82 68.58 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "7f9ce76a-b943-4fa5-b50d-73c6a0b27b3d")
 		)
@@ -14302,7 +14363,7 @@
 				)
 			)
 		)
-		(property "Value" "25k"
+		(property "Value" "24.9k"
 			(at 130.556 249.936 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14312,7 +14373,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 125.222 248.92 90)
 			(hide yes)
 			(show_name no)
@@ -14345,6 +14406,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C138027" (at 127 248.92 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "8bbe0230-bc9c-481a-a2a4-e98fc97942b7")
 		)
@@ -14505,6 +14567,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C2693497" (at 269.24 113.03 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "3"
 			(uuid "7b0bdd88-593e-40a7-b1de-eb1a2035f132")
 		)
@@ -14649,7 +14712,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 189.23 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -14682,6 +14745,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C14663" (at 189.23 189.23 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "882ae220-70ac-4e98-afc1-88807360cf2e")
 		)
@@ -14963,7 +15027,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 290.322 162.56 90)
 			(hide yes)
 			(show_name no)
@@ -14996,6 +15060,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C25764" (at 292.1 162.56 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "788bf069-ad30-43e3-bff2-c43a19469106")
 		)
@@ -15042,7 +15107,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 291.592 120.65 90)
 			(hide yes)
 			(show_name no)
@@ -15075,6 +15140,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C27009" (at 293.37 120.65 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "5d756fc3-9314-4536-bbb5-28c41eac19c0")
 		)
@@ -15123,7 +15189,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 309.88 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -15156,6 +15222,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C45783" (at 309.88 196.85 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "ea8d45e7-e95d-43d8-bac3-4b956f820be9")
 		)
@@ -15280,7 +15347,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 217.17 200.152 90)
 			(hide yes)
 			(show_name no)
@@ -15313,6 +15380,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C25741" (at 217.17 201.93 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "eae74c45-7937-4115-91fd-4a25322500f9")
 		)
@@ -15359,7 +15427,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
 			(at 168.91 48.768 90)
 			(hide yes)
 			(show_name no)
@@ -15392,6 +15460,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C7467248" (at 168.91 46.99 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "f463819d-da6d-4774-bdab-72a05c620886")
 		)
@@ -15668,7 +15737,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "94uF"
+		(property "Value" "22uF"
 			(at 106.934 230.886 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15679,7 +15748,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 105.41 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -15712,6 +15781,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C12891" (at 105.41 228.6 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "03fd1787-2fd5-4eea-9748-ad1caa985402")
 		)
@@ -15760,7 +15830,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 118.11 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -15793,6 +15863,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C32949" (at 118.11 242.57 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "e654ed76-2dea-463b-b38c-d12278dc0274")
 		)
@@ -15839,7 +15910,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 141.478 135.89 90)
 			(hide yes)
 			(show_name no)
@@ -15872,6 +15943,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C17168" (at 139.7 135.89 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "74d490dd-7006-4510-893b-fb220d9d1ead")
 		)
@@ -15996,7 +16068,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_Changjiang_FXL0420"
 			(at 284.48 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -16040,6 +16112,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C6331050" (at 284.48 194.31 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "2"
 			(uuid "44b0a7b4-0790-4526-a1f6-ea19d59f5ff1")
 		)
@@ -16086,7 +16159,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_Changjiang_FXL0420"
 			(at 281.94 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -16130,6 +16203,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C6331050" (at 281.94 147.32 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "2"
 			(uuid "4ac30015-c17d-4c24-b729-b06a64f97b40")
 		)
@@ -16167,7 +16241,7 @@
 				)
 			)
 		)
-		(property "Value" "7.5A"
+		(property "Value" "4A"
 			(at 196.85 78.74 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16177,7 +16251,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Fuse:Fuse_1206_3216Metric"
 			(at 196.85 80.772 90)
 			(hide yes)
 			(show_name no)
@@ -16210,6 +16284,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C136349" (at 196.85 82.55 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "4d1200a0-067c-4fe5-b27e-b90dab0d6fbd")
 		)
@@ -16404,7 +16479,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "18V"
+		(property "Value" "SMAJ18A"
 			(at 233.68 80.0099 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16415,7 +16490,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 231.14 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -16448,6 +16523,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C908771" (at 231.14 78.74 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "43cb11f9-4ac7-42f6-98a5-93fa46025810")
 		)
@@ -16496,7 +16572,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 110.49 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -16529,6 +16605,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C98192" (at 110.49 109.22 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "8c7ef8df-611a-42e5-8231-cd3f60d7a296")
 		)
@@ -16575,7 +16652,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 153.162 74.93 90)
 			(hide yes)
 			(show_name no)
@@ -16608,6 +16685,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C25744" (at 154.94 74.93 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "172acbf2-6dc2-4f41-9347-a8472d0678ed")
 		)
@@ -16811,6 +16889,7 @@
 				(justify bottom)
 			)
 		)
+		(property "LCSC" "C2876600" (at 152.4 204.47 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "2"
 			(uuid "5f1493f8-c6f8-43fa-a1c9-9bbbef3a8a5d")
 		)
@@ -16895,7 +16974,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 115.57 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -16928,6 +17007,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C14663" (at 115.57 189.23 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "30b048ad-1bc1-4571-b308-4f98bd2a9fd1")
 		)
@@ -16974,7 +17054,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_Changjiang_FXL0420"
 			(at 283.21 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -17018,6 +17098,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C6331050" (at 283.21 105.41 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "2"
 			(uuid "b3c3a17b-24ed-4742-be9a-e71991fe13ea")
 		)
@@ -17067,7 +17148,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 199.39 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -17100,6 +17181,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C14663" (at 199.39 109.22 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "ee5bbfc8-a70b-4b29-add1-d8bc90d8a726")
 		)
@@ -17304,7 +17386,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 300.99 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -17337,6 +17419,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C106996" (at 300.99 121.92 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "98b5b66e-f603-4911-be73-4f8c15ce9395")
 		)
@@ -17386,7 +17469,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 180.34 207.01 0)
 			(hide yes)
 			(show_name no)
@@ -17419,6 +17502,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C15849" (at 180.34 207.01 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "ea07aa68-192f-4b5b-93ff-8dad4ef6b416")
 		)
@@ -17543,7 +17627,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
 			(at 106.68 147.828 90)
 			(hide yes)
 			(show_name no)
@@ -17576,6 +17660,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C7467248" (at 106.68 146.05 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "3680a782-b888-49a0-9f9e-fb710a5c936d")
 		)
@@ -17586,84 +17671,6 @@
 			(project "skimmer"
 				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
 					(reference "R516")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 190.5 86.36 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f71d83d7-fb2b-48be-902b-78048a68f998")
-		(property "Reference" "#PWR0504"
-			(at 190.5 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 190.5 91.44 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 190.5 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 190.5 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 190.5 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "17d87b89-08e2-46df-b192-1d52316d8bbd")
-		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0504")
 					(unit 1)
 				)
 			)
@@ -17859,7 +17866,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 107.95 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -17892,6 +17899,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C15195" (at 107.95 69.85 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "25914578-6238-404b-90ea-9a118b3dcb60")
 		)
@@ -17940,7 +17948,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 102.87 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -17973,6 +17981,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C98192" (at 102.87 189.23 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "60ebe448-8d66-46b6-b9c7-7e49cc73879b")
 		)
@@ -18019,7 +18028,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
 			(at 314.96 196.088 90)
 			(hide yes)
 			(show_name no)
@@ -18052,6 +18061,7 @@
 				)
 			)
 		)
+		(property "LCSC" "C7419996" (at 314.96 194.31 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "e82cc755-7955-438d-845e-70346207304f")
 		)
@@ -18223,4 +18233,5 @@
 			)
 		)
 	)
+	(global_label "BATT_NEG" (shape bidirectional) (at 190.5 86.36 270) (effects (font (size 1.27 1.27)) (justify right)) (uuid "7ce8dfa6-8c2c-4df5-8352-384afcb0b779"))
 )
