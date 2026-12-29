@@ -3893,16 +3893,6 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 147.32) (xy 249.5837 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2609829c-98a2-4146-8137-3ec461bf25d3")
-	)
-	(wire
-		(pts
 			(xy 121.92 146.05) (xy 123.19 146.05)
 		)
 		(stroke
@@ -4953,16 +4943,6 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 105.41) (xy 250.8537 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9f0f60c0-3a13-46ba-89a7-aa1eda9458ea")
-	)
-	(wire
-		(pts
 			(xy 134.62 214.63) (xy 134.62 219.71)
 		)
 		(stroke
@@ -5711,7 +5691,8 @@
 		)
 		(uuid "0205a1cf-ca7f-4fae-935f-2ec83101f5ff")
 	)
-	(label "PA_EN"
+	(hierarchical_label "PA_EN"
+		(shape input)
 		(at 90.17 111.76 0)
 		(effects
 			(font
@@ -9154,7 +9135,7 @@
 				)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "9.09k"
 			(at 129.794 164.084 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18081,6 +18062,162 @@
 			(project "skimmer"
 				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
 					(reference "R518")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 250.8537 105.41 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4cfe8db4-0889-4754-b764-7248e8fa25e0")
+		(property "Reference" "#PWR590"
+			(at 250.8537 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 250.8537 110.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 250.8537 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 250.8537 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 250.8537 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d81d4ed4-9ff1-4505-904c-c63ecd9a4e9c")
+		)
+		(instances
+			(project "skimmer"
+				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
+					(reference "#PWR590")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 249.5837 147.32 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f01ad023-6ac2-46c2-8981-e2dc020a96b2")
+		(property "Reference" "#PWR591"
+			(at 249.5837 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 249.5837 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 249.5837 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 249.5837 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 249.5837 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5e30d22a-8bbf-4d51-87de-4afd2c48f1dc")
+		)
+		(instances
+			(project "skimmer"
+				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
+					(reference "#PWR591")
 					(unit 1)
 				)
 			)

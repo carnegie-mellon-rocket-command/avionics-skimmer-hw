@@ -2,4 +2,7 @@
 	(version 7)
 	(lib (name "U_USB3300-EZK") (type "KiCad") (uri "${KIPRJMOD}/libraries/U_USB3300-EZK/footprints.pretty") (options "") (descr ""))
 	(lib (name "FLT_CBP-915C+") (type "KiCad") (uri "${KIPRJMOD}/libraries/FLT_CBP-915C+/footprints.pretty") (options "") (descr ""))
+	(lib (name "LM61460AFSQRJRRQ1") (type "KiCad") (uri "${KIPRJMOD}/ExternalSymbolsUsed/LM61460AFSQRJRRQ1") (options "") (descr ""))
+	(lib (name "ADP1755ACPZ-R7") (type "KiCad") (uri "${KIPRJMOD}/ExternalSymbolsUsed/ADP1755ACPZ-R7") (options "") (descr ""))
+	(lib (name "AD936x") (type "KiCad") (uri "${KIPRJMOD}/libraries/AD936x/footprints.pretty") (options "") (descr ""))
 )

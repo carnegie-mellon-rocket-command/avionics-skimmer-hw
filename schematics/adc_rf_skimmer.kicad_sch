@@ -289,7 +289,7 @@
 					(justify left top)
 				)
 			)
-			(property "Footprint" "BGA144C80P12X12_1000X1000X170"
+			(property "Footprint" "AD936x:BGA144C80P12X12_1000X1000X170"
 				(at 64.77 -94.92 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -6783,7 +6783,7 @@
 		)
 		(uuid "dd1c43ac-7fb4-407a-8531-09787a0307fd")
 	)
-	(hierarchical_label "AD_SPI_D0"
+	(hierarchical_label "AD_SPI_DO"
 		(shape bidirectional)
 		(at 194.31 177.8 0)
 		(effects
@@ -10378,7 +10378,7 @@
 				)
 			)
 		)
-		(property "Footprint" "BGA144C80P12X12_1000X1000X170"
+		(property "Footprint" "AD936x:BGA144C80P12X12_1000X1000X170"
 			(at 186.69 138.1 0)
 			(hide yes)
 			(show_name no)

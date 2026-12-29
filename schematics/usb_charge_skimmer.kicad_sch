@@ -4124,7 +4124,7 @@
 			)
 		)
 	)
-	(global_label "CHASSIS"
+	(global_label "GND"
 		(shape passive)
 		(at 26.67 109.22 180)
 		(effects
