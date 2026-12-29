@@ -28,7 +28,7 @@
 			(color 112 112 231 0.5)
 		)
 		(uuid "bce663e8-7953-4a34-abae-a8afc04e778b")
-		(property "Sheetname" "USB-C Charging"
+		(property "Sheetname" "Charging"
 			(at 30 39.3 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39,7 +39,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "schematics/usb_charge_skimmer.kicad_sch"
+		(property "Sheetfile" "schematics/charging.kicad_sch"
 			(at 30 66 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -157,7 +157,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "bd206d21-a9e0-44fd-ab8d-d76e1752ebe0")
-		(property "Sheetname" "Power"
+		(property "Sheetname" "Regulators"
 			(at 90 89.3 0)
 			(show_name no)
 			(do_not_autoplace no)
