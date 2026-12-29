@@ -9,6 +9,248 @@
 		(comment 1 "First draft: not reviewed")
 	)
 	(lib_symbols
+		(symbol "Memory_Flash:W25Q128JVS"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -6.35 11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "W25Q128JVS"
+				(at 7.62 11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Package_SO:SOIC-8_5.3x5.3mm_P1.27mm"
+				(at 0 22.86 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.winbond.com/resource-files/w25q128jv_dtr%20revc%2003272018%20plus.pdf"
+				(at 0 25.4 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "128Mbit / 16MiB Serial Flash Memory, Standard/Dual/Quad SPI, 2.7-3.6V, SOIC-8"
+				(at 0 27.94 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flash memory SPI QPI DTR"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*SOIC*5.3x5.3mm*P1.27mm*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "W25Q128JVS_0_1"
+				(rectangle
+					(start -7.62 10.16)
+					(end 10.16 -10.16)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "W25Q128JVS_1_1"
+				(pin input line
+					(at -10.16 7.62 0)
+					(length 2.54)
+					(name "~{CS}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -10.16 0 0)
+					(length 2.54)
+					(name "DO/IO_{1}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -10.16 -2.54 0)
+					(length 2.54)
+					(name "~{WP}/IO_{2}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -12.7 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -10.16 2.54 0)
+					(length 2.54)
+					(name "DI/IO_{0}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 5.08 0)
+					(length 2.54)
+					(name "CLK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -10.16 -5.08 0)
+					(length 2.54)
+					(name "~{HOLD}/~{RESET}/IO_{3}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 12.7 270)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector_Generic:Conn_01x04"
 		(pin_names
 			(offset 1.016)
@@ -30682,4 +30924,534 @@
 	(no_connect (at 464.82 177.8) (uuid "d77269a7-fd69-4fc2-aba7-f0f87f2e066c"))
 	(no_connect (at 190.5 187.96) (uuid "44698a3c-33de-458c-8189-0b798c15ad48"))
 	(no_connect (at 190.5 190.5) (uuid "574db438-8f28-416f-ad8f-c67573546190"))
+	(junction
+		(at 93.98 358.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b3e56ba4-48e4-43cb-a525-47aedba86c69")
+	)
+	(junction
+		(at 93.98 388.62)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c63f8f17-0ef0-4c25-ad23-0144d1f1d2c0")
+	)
+	(wire
+		(pts
+			(xy 63.5 375.92) (xy 83.82 375.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01d064ed-5b99-4704-8122-36a6e20cc769")
+	)
+	(wire
+		(pts
+			(xy 109.22 358.14) (xy 109.22 359.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06942a13-4a64-4b54-9204-2e0decbf1b22")
+	)
+	(wire
+		(pts
+			(xy 109.22 388.62) (xy 93.98 388.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2031b719-ecb7-4d69-8f5a-92fe213fd53a")
+	)
+	(wire
+		(pts
+			(xy 93.98 386.08) (xy 93.98 388.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27f06c29-2688-4beb-b816-9e8a2abd6fb6")
+	)
+	(wire
+		(pts
+			(xy 109.22 367.03) (xy 109.22 388.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "434c39bd-9efb-4ab3-9768-0dbe2f50d9f5")
+	)
+	(wire
+		(pts
+			(xy 63.5 370.84) (xy 83.82 370.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5282ce08-a9eb-4ad0-8fcc-b3c3872b26ad")
+	)
+	(wire
+		(pts
+			(xy 63.5 368.3) (xy 83.82 368.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5a091632-5381-43a5-a61e-d1db4890f3d6")
+	)
+	(wire
+		(pts
+			(xy 93.98 358.14) (xy 93.98 360.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "684ca0ce-eec1-47e3-b4b9-9a6ea78f6b93")
+	)
+	(wire
+		(pts
+			(xy 63.5 378.46) (xy 83.82 378.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "786f77ed-6767-4b31-83aa-9c0d3c856436")
+	)
+	(wire
+		(pts
+			(xy 93.98 358.14) (xy 109.22 358.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7bd6a6c0-7dd8-4a0b-913a-73bfdc96c76a")
+	)
+	(wire
+		(pts
+			(xy 63.5 365.76) (xy 83.82 365.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3e2214b-6c08-49be-af02-5701d97aaf18")
+	)
+	(wire
+		(pts
+			(xy 93.98 388.62) (xy 93.98 391.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a40ae5b9-4687-4708-a62d-edbf7d3424ae")
+	)
+	(wire
+		(pts
+			(xy 63.5 373.38) (xy 83.82 373.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db81c304-f2b4-442e-9c43-b42437cc6348")
+	)
+	(wire
+		(pts
+			(xy 93.98 356.87) (xy 93.98 358.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e08b9181-db4d-4296-8dca-07f012108b1d")
+	)
+	(global_label "FLASH_IO0"
+		(shape bidirectional)
+		(at 63.5 370.84 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "33cd0631-7bb7-4f98-9e12-c5189163b031")
+	)
+	(global_label "FLASH_IO1"
+		(shape bidirectional)
+		(at 63.5 373.38 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "59aa3608-dd9c-4ca1-a33b-190cb2675338")
+	)
+	(global_label "FLASH_CS_N"
+		(shape input)
+		(at 63.5 365.76 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8f6ea2f0-332b-475c-901d-9280285ea177")
+	)
+	(global_label "FLASH_CLK"
+		(shape input)
+		(at 63.5 368.3 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a5aa8467-b224-4eca-9ed3-a1f4bbc40670")
+	)
+	(global_label "FLASH_IO3"
+		(shape bidirectional)
+		(at 63.5 378.46 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "add9a40c-5a34-4d89-b202-b67c2c819281")
+	)
+	(global_label "FLASH_IO2"
+		(shape bidirectional)
+		(at 63.5 375.92 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d92b0655-e68f-40f0-a08a-f6a2bb4faffd")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 93.98 391.16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "16c9ba1e-0651-4f30-ad2b-ec7d1a31189f")
+		(property "Reference" "#PWR0313"
+			(at 93.98 397.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 93.98 396.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 93.98 391.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 93.98 391.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 93.98 391.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ce769fa8-7d93-4194-8b0f-49c818097fa8")
+		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/58fc8cdf-7a79-44ea-93f2-136cccdbf058" (reference "#PWR0313") (unit 1))))
+	)
+	(symbol
+		(lib_id "Memory_Flash:W25Q128JVS")
+		(at 93.98 373.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "45233b9a-7fb4-4034-aa39-fcff75b784a2")
+		(property "Reference" "U502"
+			(at 105.41 372.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "W25Q128JVSIQ"
+			(at 105.41 374.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_SO:SOIC-8_5.3x5.3mm_P1.27mm"
+			(at 93.98 350.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/w25q128jv_dtr%20revc%2003272018%20plus.pdf"
+			(at 93.98 347.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "128Mbit / 16MiB Serial Flash Memory, Standard/Dual/Quad SPI, 2.7-3.6V, SOIC-8"
+			(at 93.98 345.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C97521" (at 93.98 373.38 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "7"
+			(uuid "ff2a61be-fbd9-47c5-a3ab-59132171e0a3")
+		)
+		(pin "2"
+			(uuid "4aebb0cd-7704-4dfa-b99c-6f2860b38f66")
+		)
+		(pin "1"
+			(uuid "b68d3cc7-72e7-48ca-a18b-f6ffcf02291c")
+		)
+		(pin "5"
+			(uuid "d829a828-decd-4e64-a734-63bbf230b551")
+		)
+		(pin "8"
+			(uuid "fed53d59-132e-4396-aa3a-0b31d7e00ee2")
+		)
+		(pin "3"
+			(uuid "07e6cdb3-f1c1-4567-8996-46e92bae92e8")
+		)
+		(pin "4"
+			(uuid "5c73731b-a3da-4007-83a1-c4bb644b7871")
+		)
+		(pin "6"
+			(uuid "22b22fbe-a95c-4fb7-a7de-329031b6c308")
+		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/58fc8cdf-7a79-44ea-93f2-136cccdbf058" (reference "U502") (unit 1))))
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 93.98 356.87 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b683e91d-5c00-43c3-b955-242e27606b31")
+		(property "Reference" "#PWR0312"
+			(at 93.98 360.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 93.98 351.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 93.98 356.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 93.98 356.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 93.98 356.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9bc3e67c-9fad-410e-b397-eeb8937f07e6")
+		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/58fc8cdf-7a79-44ea-93f2-136cccdbf058" (reference "#PWR0312") (unit 1))))
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 109.22 363.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f68e30d9-27d9-4d33-b922-e6e07e7f30bc")
+		(property "Reference" "C562"
+			(at 113.03 361.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 113.03 364.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 110.185 367.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 109.22 363.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 109.22 363.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1525" (at 109.22 363.22 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1"
+			(uuid "9530050c-b384-41d5-9d1a-5022ed47f737")
+		)
+		(pin "2"
+			(uuid "85966907-d205-481c-a6f1-be5a3251080b")
+		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/58fc8cdf-7a79-44ea-93f2-136cccdbf058" (reference "C562") (unit 1))))
+	)
 )

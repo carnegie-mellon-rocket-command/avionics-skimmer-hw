@@ -3,7 +3,7 @@
 	(generator "eeschema")
 	(generator_version "10.0")
 	(uuid "0e579e83-9566-4efa-8aa8-4c2586e4e390")
-	(paper "A2")
+	(paper "A4")
 	(title_block
 		(title "Skimmer")
 		(date "2026-12-08")
@@ -13,8 +13,8 @@
 	)
 	(lib_symbols)
 	(sheet
-		(at 30 40)
-		(size 40.64 25.4)
+		(at 30.48 127)
+		(size 45.72 30.48)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -25,11 +25,10 @@
 			(type solid)
 		)
 		(fill
-			(color 112 112 231 0.5)
-		)
+			(color 0 0 0 0.0000))
 		(uuid "bce663e8-7953-4a34-abae-a8afc04e778b")
 		(property "Sheetname" "Charging"
-			(at 30 39.3 0)
+			(at 30.48 126.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -40,7 +39,7 @@
 			)
 		)
 		(property "Sheetfile" "schematics/charging.kicad_sch"
-			(at 30 66 0)
+			(at 30.48 158.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -50,11 +49,11 @@
 				(justify left bottom)
 			)
 		)
-		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390" (page "2"))))
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390" (page "3"))))
 	)
 	(sheet
-		(at 90 40)
-		(size 40.64 25.4)
+		(at 88.9 63.5)
+		(size 45.72 30.48)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -65,11 +64,10 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0)
-		)
+			(color 0 0 0 0.0000))
 		(uuid "58fc8cdf-7a79-44ea-93f2-136cccdbf058")
 		(property "Sheetname" "FPGA"
-			(at 90 39.3 0)
+			(at 88.9 62.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -80,7 +78,7 @@
 			)
 		)
 		(property "Sheetfile" "schematics/fpga.kicad_sch"
-			(at 90 66 0)
+			(at 88.9 94.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -90,21 +88,23 @@
 				(justify left top)
 			)
 		)
-		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390" (page "3"))))
-	)
-	(sheet (at 150 40) (size 40.64 25.4) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (stroke (width 0.15) (type solid)) (fill (color 0 0 0 0.0)) (uuid "8274a7bf-2f61-455e-9ee8-6890262068b1")
-		(property "Sheetname" "Transceiver" (at 150 39.3 0) (effects (font (size 1.27 1.27)) (justify left bottom)))
-		(property "Sheetfile" "schematics/ad936x.kicad_sch" (at 150 66 0) (effects (font (size 1.27 1.27)) (justify left top)))
-		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390" (page "4"))))
-	)
-	(sheet (at 210 40) (size 40.64 25.4) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (stroke (width 0.15) (type solid)) (fill (color 0 0 0 0.0)) (uuid "03d12e5d-36a3-4525-a472-be0e04550257")
-		(property "Sheetname" "RF Amplifier" (at 210 39.3 0) (effects (font (size 1.27 1.27)) (justify left bottom)))
-		(property "Sheetfile" "schematics/rf_tx.kicad_sch" (at 210 66 0) (effects (font (size 1.27 1.27)) (justify left top)))
 		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390" (page "5"))))
 	)
+	(sheet (at 147.32 63.5) (size 45.72 30.48) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (stroke (width 0.15) (type solid)) (fill (color 0 0 0 0.0000))
+		(uuid "8274a7bf-2f61-455e-9ee8-6890262068b1")
+		(property "Sheetname" "Transceiver" (at 147.32 62.8 0) (effects (font (size 1.27 1.27)) (justify left bottom)))
+		(property "Sheetfile" "schematics/ad936x.kicad_sch" (at 147.32 94.6 0) (effects (font (size 1.27 1.27)) (justify left top)))
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390" (page "7"))))
+	)
+	(sheet (at 205.74 63.5) (size 45.72 30.48) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (stroke (width 0.15) (type solid)) (fill (color 0 0 0 0.0000))
+		(uuid "03d12e5d-36a3-4525-a472-be0e04550257")
+		(property "Sheetname" "RF Amplifier" (at 205.74 62.8 0) (effects (font (size 1.27 1.27)) (justify left bottom)))
+		(property "Sheetfile" "schematics/rf_tx.kicad_sch" (at 205.74 94.6 0) (effects (font (size 1.27 1.27)) (justify left top)))
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390" (page "8"))))
+	)
 	(sheet
-		(at 30 90)
-		(size 40.64 25.4)
+		(at 30.48 63.5)
+		(size 45.72 30.48)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -114,11 +114,10 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0)
-		)
+			(color 0 0 0 0.0000))
 		(uuid "babcc38a-4e7c-4eac-b924-d6c9c57b3fa6")
 		(property "Sheetname" "Ethernet"
-			(at 30 89.3 0)
+			(at 30.48 62.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -129,7 +128,7 @@
 			)
 		)
 		(property "Sheetfile" "schematics/ethernet.kicad_sch"
-			(at 30 116 0)
+			(at 30.48 94.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -142,8 +141,8 @@
 		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390" (page "6"))))
 	)
 	(sheet
-		(at 90 90)
-		(size 40.64 25.4)
+		(at 147.32 127)
+		(size 45.72 30.48)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -154,11 +153,10 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0)
-		)
+			(color 0 0 0 0.0000))
 		(uuid "bd206d21-a9e0-44fd-ab8d-d76e1752ebe0")
 		(property "Sheetname" "Regulators"
-			(at 90 89.3 0)
+			(at 147.32 126.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -169,7 +167,7 @@
 			)
 		)
 		(property "Sheetfile" "schematics/power.kicad_sch"
-			(at 90 116 0)
+			(at 147.32 158.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -179,53 +177,16 @@
 				(justify left top)
 			)
 		)
-		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390" (page "7"))))
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390" (page "4"))))
 	)
-	(sheet
-		(at 150 90)
-		(size 40.64 25.4)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "e389ce2e-7814-4405-8286-384b356e98e5")
-		(property "Sheetname" "SPIflash"
-			(at 150 89.3 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "schematics/spiflash.kicad_sch"
-			(at 150 116 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390" (page "8"))))
+	(sheet (at 88.9 127) (size 45.72 30.48) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (stroke (width 0.15) (type solid)) (fill (color 0 0 0 0.0000))
+		(uuid "44bbe9af-9933-4182-b04a-ff6124bfcc8f")
+		(property "Sheetname" "Battery" (at 88.9 126.3 0) (effects (font (size 1.27 1.27)) (justify left bottom)))
+		(property "Sheetfile" "schematics/battery.kicad_sch" (at 88.9 158.1 0) (effects (font (size 1.27 1.27)) (justify left top)))
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390" (page "2"))))
 	)
-	(sheet (at 210 90) (size 40.64 25.4) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (stroke (width 0.15) (type solid)) (fill (color 0 0 0 0.0)) (uuid "44bbe9af-9933-4182-b04a-ff6124bfcc8f")
-		(property "Sheetname" "Battery" (at 210 89.3 0) (effects (font (size 1.27 1.27)) (justify left bottom)))
-		(property "Sheetfile" "schematics/battery.kicad_sch" (at 210 116 0) (effects (font (size 1.27 1.27)) (justify left top)))
-		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390" (page "9"))))
-	)
+	(text "Video path: Ethernet  >  FPGA  >  Transceiver  >  RF Amplifier  >  antenna" (exclude_from_sim no) (at 30.48 53.34 0) (effects (font (size 2.54 2.54) (thickness 0.508) (bold yes)) (justify left)) (uuid "aefbc504-0ee5-446a-9f4e-735db30f0037"))
+	(text "Power: Charging  >  Battery  >  Regulators" (exclude_from_sim no) (at 30.48 116.84 0) (effects (font (size 2.54 2.54) (thickness 0.508) (bold yes)) (justify left)) (uuid "63e05135-370c-47d1-9b0a-ee29c2ea9aa2"))
 	(sheet_instances
 		(path "/"
 			(page "1")
