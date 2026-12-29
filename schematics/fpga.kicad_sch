@@ -10821,16 +10821,6 @@
 	)
 	(wire
 		(pts
-			(xy 464.82 190.5) (xy 459.74 190.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "181a5438-a909-583c-9056-b8e87da2d706")
-	)
-	(wire
-		(pts
 			(xy 144.78 254) (xy 142.24 254)
 		)
 		(stroke
@@ -11751,16 +11741,6 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 190.5) (xy 195.58 190.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4c151dcd-b1ff-54f0-94b3-b2a8b021ead2")
-	)
-	(wire
-		(pts
 			(xy 307.34 312.42) (xy 304.8 312.42)
 		)
 		(stroke
@@ -11818,16 +11798,6 @@
 			(type default)
 		)
 		(uuid "4f0f2272-8d85-55a3-a595-50373fa29b9f")
-	)
-	(wire
-		(pts
-			(xy 190.5 165.1) (xy 195.58 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4f207128-2f16-54de-ad49-9b4590db2395")
 	)
 	(wire
 		(pts
@@ -12571,16 +12541,6 @@
 	)
 	(wire
 		(pts
-			(xy 464.82 187.96) (xy 459.74 187.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "79e90d9c-517a-5e07-a0a5-e328b5cb7336")
-	)
-	(wire
-		(pts
 			(xy 363.22 53.34) (xy 363.22 50.8)
 		)
 		(stroke
@@ -13191,16 +13151,6 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 187.96) (xy 195.58 187.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9ab30583-1813-5af7-8bc6-65a4fa20f86e")
-	)
-	(wire
-		(pts
 			(xy 378.46 162.56) (xy 383.54 162.56)
 		)
 		(stroke
@@ -13448,16 +13398,6 @@
 			(type default)
 		)
 		(uuid "a4e92c31-611e-5df1-a04b-1eb6d46eb31c")
-	)
-	(wire
-		(pts
-			(xy 464.82 160.02) (xy 459.74 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a6a6b114-76ca-5f8d-8186-3fffdf7b734c")
 	)
 	(wire
 		(pts
@@ -14431,16 +14371,6 @@
 	)
 	(wire
 		(pts
-			(xy 464.82 177.8) (xy 459.74 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e3fdc949-0c60-5de3-a579-c67792de089f")
-	)
-	(wire
-		(pts
 			(xy 99.06 299.72) (xy 101.6 299.72)
 		)
 		(stroke
@@ -15029,7 +14959,7 @@
 		)
 		(uuid "ffa75ade-3ff0-5d8a-950d-9eef172847ba")
 	)
-	(hierarchical_label "PELB_TX_D1"
+	(hierarchical_label "PELB_TXD1"
 		(shape output)
 		(at 459.74 185.42 180)
 		(effects
@@ -15040,7 +14970,7 @@
 		)
 		(uuid "010e7025-23e6-5983-b5b3-a4f085512237")
 	)
-	(hierarchical_label "PELB_RX_DV"
+	(hierarchical_label "PELB_CRS_DV"
 		(shape input)
 		(at 459.74 162.56 180)
 		(effects
@@ -15062,7 +14992,7 @@
 		)
 		(uuid "0fb60fb6-4539-540e-aac1-af58e303fde6")
 	)
-	(hierarchical_label "PELB_RX_D1"
+	(hierarchical_label "PELB_RXD1"
 		(shape input)
 		(at 459.74 149.86 180)
 		(effects
@@ -15073,7 +15003,7 @@
 		)
 		(uuid "0fdb5faa-7d50-571e-9077-1f79c7c7cd9b")
 	)
-	(hierarchical_label "PELB_RX_D2"
+	(hierarchical_label "PELB_RXER"
 		(shape input)
 		(at 459.74 157.48 180)
 		(effects
@@ -15083,17 +15013,6 @@
 			(justify right)
 		)
 		(uuid "103fc253-175b-5857-a6a7-8dc8ac1b4ce6")
-	)
-	(hierarchical_label "PELB_GTX_CLK"
-		(shape output)
-		(at 459.74 177.8 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "109e3e5f-3a72-5138-b5ea-536052f21d4f")
 	)
 	(hierarchical_label "FLASH_IO1"
 		(shape bidirectional)
@@ -15139,17 +15058,6 @@
 		)
 		(uuid "1e44e3f2-47f2-505b-80ea-e5435dee415f")
 	)
-	(hierarchical_label "PELB_RX_D3"
-		(shape input)
-		(at 459.74 160.02 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "1ee4a4c8-f475-59e9-a88b-0a285f743994")
-	)
 	(hierarchical_label "AD_P1_D8"
 		(shape bidirectional)
 		(at 383.54 187.96 0)
@@ -15194,7 +15102,7 @@
 		)
 		(uuid "28ffd110-75d3-5d54-bdbc-cdef4939f988")
 	)
-	(hierarchical_label "PELA_TX_D0"
+	(hierarchical_label "PELA_TXD0"
 		(shape output)
 		(at 195.58 182.88 0)
 		(effects
@@ -15205,7 +15113,7 @@
 		)
 		(uuid "330b6980-675c-5eb3-aa9f-2568056e7fd0")
 	)
-	(hierarchical_label "PELA_RX_DV"
+	(hierarchical_label "PELA_CRS_DV"
 		(shape input)
 		(at 195.58 157.48 0)
 		(effects
@@ -15216,7 +15124,7 @@
 		)
 		(uuid "34b9daf4-6f0c-54aa-a756-18f1363d58cb")
 	)
-	(hierarchical_label "PELA_GTX_CLK"
+	(hierarchical_label "PA_EN"
 		(shape output)
 		(at 195.58 167.64 0)
 		(effects
@@ -15282,7 +15190,7 @@
 		)
 		(uuid "58ea29af-147d-5845-ada6-4b77d559f94f")
 	)
-	(hierarchical_label "PELA_RX_D2"
+	(hierarchical_label "PELA_RXER"
 		(shape input)
 		(at 195.58 162.56 0)
 		(effects
@@ -15315,7 +15223,7 @@
 		)
 		(uuid "64e29843-1e38-5833-8e06-9ac5726dbbe4")
 	)
-	(hierarchical_label "PELB_RX_D0"
+	(hierarchical_label "PELB_RXD0"
 		(shape input)
 		(at 459.74 147.32 180)
 		(effects
@@ -15359,28 +15267,6 @@
 		)
 		(uuid "78c83f2a-6fec-56bd-aab0-ee5db583e770")
 	)
-	(hierarchical_label "PELA_RX_D3"
-		(shape input)
-		(at 195.58 165.1 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "797ba393-7c16-5b03-a345-f010f1cdb786")
-	)
-	(hierarchical_label "PELA_TX_D3"
-		(shape output)
-		(at 195.58 190.5 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "80fc917c-b8c6-5a21-96c4-d4ed08849be1")
-	)
 	(hierarchical_label "AD_P0_D7"
 		(shape bidirectional)
 		(at 383.54 160.02 0)
@@ -15403,7 +15289,7 @@
 		)
 		(uuid "89875287-d219-506a-9906-7956d7711abc")
 	)
-	(hierarchical_label "PELB_TX_EN"
+	(hierarchical_label "PELB_TXEN"
 		(shape output)
 		(at 459.74 193.04 180)
 		(effects
@@ -15424,17 +15310,6 @@
 			(justify left)
 		)
 		(uuid "8eb0d361-d535-5f57-a31b-ed7224bdfc6a")
-	)
-	(hierarchical_label "PELB_TX_D3"
-		(shape output)
-		(at 459.74 190.5 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "90c565be-22d7-5158-9994-881db9be5d71")
 	)
 	(hierarchical_label "AD_P1_D1"
 		(shape bidirectional)
@@ -15480,17 +15355,6 @@
 		)
 		(uuid "9a478ace-6185-5a94-a43e-bbcc78175db2")
 	)
-	(hierarchical_label "PELB_TX_D2"
-		(shape output)
-		(at 459.74 187.96 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "9cbbb1d6-4ca3-5eb7-ba03-ead840c46aea")
-	)
 	(hierarchical_label "FLASH_IO3"
 		(shape bidirectional)
 		(at 40.64 83.82 180)
@@ -15513,7 +15377,7 @@
 		)
 		(uuid "9ee7fab0-e379-59d0-9b9d-3603e3e3f138")
 	)
-	(hierarchical_label "PELA_TX_EN"
+	(hierarchical_label "PELA_TXEN"
 		(shape output)
 		(at 195.58 193.04 0)
 		(effects
@@ -15546,7 +15410,7 @@
 		)
 		(uuid "a9b5214f-6fd3-5d67-ad66-4dddc33eac23")
 	)
-	(hierarchical_label "PELA_RX_D1"
+	(hierarchical_label "PELA_RXD1"
 		(shape input)
 		(at 195.58 149.86 0)
 		(effects
@@ -15579,7 +15443,7 @@
 		)
 		(uuid "b78aeb61-cdcb-522d-bfbf-ba9059b864e5")
 	)
-	(hierarchical_label "PELA_TX_D1"
+	(hierarchical_label "PELA_TXD1"
 		(shape output)
 		(at 195.58 185.42 0)
 		(effects
@@ -15623,17 +15487,6 @@
 		)
 		(uuid "c034862c-d961-56a6-b539-ff4dbfb09511")
 	)
-	(hierarchical_label "PELA_TX_D2"
-		(shape output)
-		(at 195.58 187.96 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "c26da464-dd21-5cac-b49c-8cf68f1a8761")
-	)
 	(hierarchical_label "AD_P0_D6"
 		(shape bidirectional)
 		(at 383.54 157.48 0)
@@ -15645,7 +15498,7 @@
 		)
 		(uuid "c34d37f7-c3e4-551b-9bed-9fac44c2e753")
 	)
-	(hierarchical_label "PELB_TX_D0"
+	(hierarchical_label "PELB_TXD0"
 		(shape output)
 		(at 459.74 182.88 180)
 		(effects
@@ -15733,7 +15586,7 @@
 		)
 		(uuid "e33f1545-5217-5228-8260-f78fc22eca2f")
 	)
-	(hierarchical_label "PELB_RX_CLK"
+	(hierarchical_label "PELB_REF_CLK"
 		(shape input)
 		(at 459.74 137.16 180)
 		(effects
@@ -15755,7 +15608,7 @@
 		)
 		(uuid "eeeb244c-3c4c-53c3-a946-92554fb2242e")
 	)
-	(hierarchical_label "PELA_RX_D0"
+	(hierarchical_label "PELA_RXD0"
 		(shape input)
 		(at 195.58 147.32 0)
 		(effects
@@ -15766,7 +15619,7 @@
 		)
 		(uuid "ef5e5fa7-ae11-5c03-a0cb-742fa88b83cd")
 	)
-	(hierarchical_label "PELA_RX_CLK"
+	(hierarchical_label "PELA_REF_CLK"
 		(shape input)
 		(at 195.58 137.16 0)
 		(effects
@@ -31470,4 +31323,11 @@
 			)
 		)
 	)
+	(no_connect (at 190.5 165.1) (uuid "fb971733-7f3a-4f68-a233-c2e2f9813f1f"))
+	(no_connect (at 190.5 187.96) (uuid "30d5b9fb-8a7c-4556-a7e9-aca4866e8a76"))
+	(no_connect (at 190.5 190.5) (uuid "67e07cc2-dc93-400b-b5f5-e10b81eba507"))
+	(no_connect (at 464.82 160.02) (uuid "7cdad051-6810-4d26-b3a0-812132ef43d9"))
+	(no_connect (at 464.82 187.96) (uuid "581ca9e6-fbaa-48df-9352-8df852b75b15"))
+	(no_connect (at 464.82 190.5) (uuid "7b284dd7-8d89-4da8-9708-92bff5f813a3"))
+	(no_connect (at 464.82 177.8) (uuid "d77269a7-fd69-4fc2-aba7-f0f87f2e066c"))
 )
