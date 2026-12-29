@@ -809,7 +809,7 @@
 		)
 		(uuid "e08b9181-db4d-4296-8dca-07f012108b1d")
 	)
-	(hierarchical_label "FLASH_IO0"
+	(global_label "FLASH_IO0"
 		(shape bidirectional)
 		(at 102.87 82.55 180)
 		(effects
@@ -820,7 +820,7 @@
 		)
 		(uuid "33cd0631-7bb7-4f98-9e12-c5189163b031")
 	)
-	(hierarchical_label "FLASH_IO1"
+	(global_label "FLASH_IO1"
 		(shape bidirectional)
 		(at 102.87 85.09 180)
 		(effects
@@ -831,7 +831,7 @@
 		)
 		(uuid "59aa3608-dd9c-4ca1-a33b-190cb2675338")
 	)
-	(hierarchical_label "FLASH_CS_N"
+	(global_label "FLASH_CS_N"
 		(shape input)
 		(at 102.87 77.47 180)
 		(effects
@@ -842,7 +842,7 @@
 		)
 		(uuid "8f6ea2f0-332b-475c-901d-9280285ea177")
 	)
-	(hierarchical_label "FLASH_CLK"
+	(global_label "FLASH_CLK"
 		(shape input)
 		(at 102.87 80.01 180)
 		(effects
@@ -853,7 +853,7 @@
 		)
 		(uuid "a5aa8467-b224-4eca-9ed3-a1f4bbc40670")
 	)
-	(hierarchical_label "FLASH_IO3"
+	(global_label "FLASH_IO3"
 		(shape bidirectional)
 		(at 102.87 90.17 180)
 		(effects
@@ -864,7 +864,7 @@
 		)
 		(uuid "add9a40c-5a34-4d89-b202-b67c2c819281")
 	)
-	(hierarchical_label "FLASH_IO2"
+	(global_label "FLASH_IO2"
 		(shape bidirectional)
 		(at 102.87 87.63 180)
 		(effects
@@ -887,7 +887,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "16c9ba1e-0651-4f30-ad2b-ec7d1a31189f")
-		(property "Reference" "#PWR0402"
+		(property "Reference" "#PWR0313"
 			(at 133.35 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -944,14 +944,7 @@
 		(pin "1"
 			(uuid "ce769fa8-7d93-4194-8b0f-49c818097fa8")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/e389ce2e-7814-4405-8286-384b356e98e5"
-					(reference "#PWR0402")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/e389ce2e-7814-4405-8286-384b356e98e5" (reference "#PWR0313") (unit 1))))
 	)
 	(symbol
 		(lib_id "Memory_Flash:W25Q128JVS")
@@ -965,7 +958,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "45233b9a-7fb4-4034-aa39-fcff75b784a2")
-		(property "Reference" "U401"
+		(property "Reference" "U502"
 			(at 144.78 83.8199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1045,14 +1038,7 @@
 		(pin "6"
 			(uuid "22b22fbe-a95c-4fb7-a7de-329031b6c308")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/e389ce2e-7814-4405-8286-384b356e98e5"
-					(reference "U401")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/e389ce2e-7814-4405-8286-384b356e98e5" (reference "U502") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:+3V3")
@@ -1066,7 +1052,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b683e91d-5c00-43c3-b955-242e27606b31")
-		(property "Reference" "#PWR0401"
+		(property "Reference" "#PWR0312"
 			(at 133.35 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -1123,14 +1109,7 @@
 		(pin "1"
 			(uuid "9bc3e67c-9fad-410e-b397-eeb8937f07e6")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/e389ce2e-7814-4405-8286-384b356e98e5"
-					(reference "#PWR0401")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/e389ce2e-7814-4405-8286-384b356e98e5" (reference "#PWR0312") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C")
@@ -1144,7 +1123,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f68e30d9-27d9-4d33-b922-e6e07e7f30bc")
-		(property "Reference" "C401"
+		(property "Reference" "C562"
 			(at 152.4 73.6599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1206,13 +1185,6 @@
 		(pin "2"
 			(uuid "85966907-d205-481c-a6f1-be5a3251080b")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/e389ce2e-7814-4405-8286-384b356e98e5"
-					(reference "C401")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/e389ce2e-7814-4405-8286-384b356e98e5" (reference "C562") (unit 1))))
 	)
 )

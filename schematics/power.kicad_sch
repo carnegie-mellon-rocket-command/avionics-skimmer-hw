@@ -5826,7 +5826,7 @@
 		)
 		(uuid "0205a1cf-ca7f-4fae-935f-2ec83101f5ff")
 	)
-	(hierarchical_label "PA_EN"
+	(global_label "PA_EN"
 		(shape input)
 		(at 90.17 111.76 0)
 		(effects
@@ -6133,7 +6133,7 @@
 		)
 		(uuid "f75ff72b-2e66-4eff-8cc0-df3d53183c45")
 	)
-	(hierarchical_label "PWR_GOOD"
+	(global_label "PWR_GOOD"
 		(shape input)
 		(at 96.52 64.77 180)
 		(effects
@@ -6156,7 +6156,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "02095202-e8e4-4084-9f6f-89b9a22769b8")
-		(property "Reference" "#PWR0532"
+		(property "Reference" "#PWR0311"
 			(at 134.62 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -6213,14 +6213,7 @@
 		(pin "1"
 			(uuid "c782f8d6-f885-43a1-84ab-8ad9aa91e8ea")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0532")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0311") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -6233,7 +6226,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "04f2d916-143c-4d6a-9769-e4425a01ddc9")
-		(property "Reference" "C531"
+		(property "Reference" "C430"
 			(at 156.464 49.022 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6295,14 +6288,7 @@
 		(pin "2"
 			(uuid "01abace6-0d81-4b83-b61d-c31675f9878d")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "C531")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "C430") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -6316,7 +6302,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "05bf33a4-4e86-4eec-9d73-df5f351f3712")
-		(property "Reference" "#PWR0507"
+		(property "Reference" "#PWR0310"
 			(at 125.73 191.77 0)
 			(hide yes)
 			(show_name no)
@@ -6374,14 +6360,7 @@
 		(pin "1"
 			(uuid "678cd058-1e53-4e8c-9203-0e5b18c7618d")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0507")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0310") (unit 1))))
 	)
 	(symbol
 		(lib_id "Transistor_FET:Q_PMOS_GDS")
@@ -6395,7 +6374,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "08242b94-13fa-44ec-9163-13b737c92158")
-		(property "Reference" "Q501"
+		(property "Reference" "Q201"
 			(at 210.82 86.36 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6458,14 +6437,7 @@
 		(pin "3"
 			(uuid "536d14e1-3b42-4659-a296-46322597df75")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "Q501")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "Q201") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -6478,7 +6450,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "12904dc3-f0ca-4a18-9f76-350b68bbbe8e")
-		(property "Reference" "R512"
+		(property "Reference" "R411"
 			(at 199.136 124.714 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6538,14 +6510,7 @@
 		(pin "2"
 			(uuid "be00ef0b-c7b4-45dd-abc9-00c36876cf3a")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "R512")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "R411") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -6559,7 +6524,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "133c5343-1bad-486a-a73d-f6583c530d35")
-		(property "Reference" "#PWR0536"
+		(property "Reference" "#PWR0309"
 			(at 300.99 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -6616,14 +6581,7 @@
 		(pin "1"
 			(uuid "f0f3fd61-d891-4cf3-b3ae-8d42ada5cb48")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0536")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0309") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:L")
@@ -6636,7 +6594,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "15f421f1-d8d2-4fbd-a66f-ad6c6b3fee55")
-		(property "Reference" "L501"
+		(property "Reference" "L401"
 			(at 119.38 227.584 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6696,14 +6654,7 @@
 		(pin "1"
 			(uuid "05e4d459-a230-4d8c-bf90-4e679d6d539e")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "L501")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "L401") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -6717,7 +6668,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1923d846-88be-4484-a68f-21c999d7b53c")
-		(property "Reference" "#PWR0535"
+		(property "Reference" "#PWR0308"
 			(at 270.51 219.71 0)
 			(hide yes)
 			(show_name no)
@@ -6774,14 +6725,7 @@
 		(pin "1"
 			(uuid "2c87afb4-1241-49ef-808f-3b5ccde4eba9")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0535")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0308") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -6794,7 +6738,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "19bdd415-e890-4627-9040-fb81f21c710c")
-		(property "Reference" "R526"
+		(property "Reference" "R425"
 			(at 313.944 102.616 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6854,14 +6798,7 @@
 		(pin "2"
 			(uuid "5f00b73c-dbd9-4fe6-8f07-482268744c91")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "R526")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "R425") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -6874,7 +6811,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1bd509c2-d225-4675-9ea1-a84448ed06ae")
-		(property "Reference" "R505"
+		(property "Reference" "R404"
 			(at 93.726 202.946 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6934,14 +6871,7 @@
 		(pin "2"
 			(uuid "4fe74033-13db-43a3-86a5-3fc53651f27a")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "R505")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "R404") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -6954,7 +6884,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1be8c129-d914-4607-8efe-80f0c234a778")
-		(property "Reference" "C519"
+		(property "Reference" "C418"
 			(at 124.46 139.446 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7016,14 +6946,7 @@
 		(pin "2"
 			(uuid "c661494d-2521-41bd-aeb9-894283edcd9f")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "C519")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "C418") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -7037,7 +6960,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1cc3fef0-6c65-4e85-ab7b-114a8b20e514")
-		(property "Reference" "C505"
+		(property "Reference" "C404"
 			(at 199.136 187.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7099,14 +7022,7 @@
 		(pin "2"
 			(uuid "81ae1484-5d3e-48b0-b0f4-aefd6a79fbcc")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "C505")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "C404") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -7119,7 +7035,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "20be9343-fc13-4b16-a5df-888f9ab02d3a")
-		(property "Reference" "C520"
+		(property "Reference" "C419"
 			(at 304.546 210.82 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7181,14 +7097,7 @@
 		(pin "2"
 			(uuid "05a5c3a4-fa7f-4181-8059-b4f0db69647f")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "C520")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "C419") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -7202,7 +7111,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "20f57576-e660-43ae-b22e-9657d1845b4a")
-		(property "Reference" "#PWR0552"
+		(property "Reference" "#PWR0307"
 			(at 298.45 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -7259,14 +7168,7 @@
 		(pin "1"
 			(uuid "ca898c4a-f569-40a8-89fe-ff2d6a609e5d")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0552")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0307") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -7280,7 +7182,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "242be7f8-d56b-48e5-b20d-2bb8c93770f6")
-		(property "Reference" "#PWR0543"
+		(property "Reference" "#PWR0306"
 			(at 93.98 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -7338,14 +7240,7 @@
 		(pin "1"
 			(uuid "0f536ed1-968b-49d0-befb-71a8f7fa0659")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0543")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0306") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:+1V8")
@@ -7358,7 +7253,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2493bc9c-9c60-4040-ad7c-ba4e4349db2c")
-		(property "Reference" "#PWR0561"
+		(property "Reference" "#PWR0305"
 			(at 171.45 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -7416,14 +7311,7 @@
 		(pin "1"
 			(uuid "5fca7c7a-b7d8-421d-96a8-d5e7c968326c")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0561")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0305") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -7436,7 +7324,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "27129840-d575-410e-bd5d-7aa9f884188e")
-		(property "Reference" "#PWR0514"
+		(property "Reference" "#PWR0304"
 			(at 96.52 226.06 0)
 			(hide yes)
 			(show_name no)
@@ -7493,14 +7381,7 @@
 		(pin "1"
 			(uuid "b1afeb0b-153d-45b5-ac69-dd8c7401bd74")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0514")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0304") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -7514,7 +7395,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "27dcad7a-bba8-474e-8db8-f9d2adca0aa3")
-		(property "Reference" "#PWR0547"
+		(property "Reference" "#PWR0303"
 			(at 299.72 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -7571,14 +7452,7 @@
 		(pin "1"
 			(uuid "9e1780a3-a0fb-4d1c-8574-f9b1b5d91593")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0547")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0303") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -7591,7 +7465,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2883b29b-e34b-416e-9d12-b42feec35b3c")
-		(property "Reference" "R513"
+		(property "Reference" "R412"
 			(at 138.176 127.254 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7651,14 +7525,7 @@
 		(pin "2"
 			(uuid "f30d3b92-7b19-48ca-8825-9b49c46daccf")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "R513")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "R412") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -7671,7 +7538,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "28e80a6e-43dc-4ba1-bcc4-d1270352be9c")
-		(property "Reference" "C523"
+		(property "Reference" "C422"
 			(at 292.608 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7733,14 +7600,7 @@
 		(pin "2"
 			(uuid "77fdcf7a-ca67-4375-9ec2-d20772539641")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "C523")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "C422") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -7753,7 +7613,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "29277f49-dfc4-43df-8787-b1de676337c2")
-		(property "Reference" "R529"
+		(property "Reference" "R428"
 			(at 288.036 169.164 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7813,14 +7673,7 @@
 		(pin "2"
 			(uuid "ca46e31a-4798-46f0-9798-d10fb73b7bce")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "R529")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "R428") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -7833,7 +7686,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2eb667b3-f289-42c8-a844-2c7a175c0a38")
-		(property "Reference" "R504"
+		(property "Reference" "R403"
 			(at 129.286 207.264 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7893,14 +7746,7 @@
 		(pin "2"
 			(uuid "5f78c1f7-4abd-4998-9b9b-d057fbdb47fa")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "R504")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "R403") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -7914,7 +7760,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2fd08b06-5738-450d-a90b-338af2ff1b4f")
-		(property "Reference" "#PWR0502"
+		(property "Reference" "#PWR0302"
 			(at 210.82 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -7971,14 +7817,7 @@
 		(pin "1"
 			(uuid "a89ca07b-7b36-4fe0-afb4-68c1c27f8a2a")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0502")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0302") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -7992,7 +7831,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "316f5894-991d-471b-bfd9-497166b6b8ed")
-		(property "Reference" "#PWR0550"
+		(property "Reference" "#PWR0301"
 			(at 267.97 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -8049,14 +7888,7 @@
 		(pin "1"
 			(uuid "9e9dfb1c-e757-4626-ab1c-1f4f13047d01")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0550")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0301") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:+1V8")
@@ -8070,7 +7902,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "31ee1f4c-fb01-4ec4-959c-9e802f6d3e7f")
-		(property "Reference" "#PWR0542"
+		(property "Reference" "#PWR0300"
 			(at 250.19 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -8127,14 +7959,7 @@
 		(pin "1"
 			(uuid "80d8b664-4a38-442b-bb4e-a16d78af61ae")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0542")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0300") (unit 1))))
 	)
 	(symbol
 		(lib_id "Regulator_Switching:TPS62823DLC")
@@ -8148,7 +7973,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "34aa0485-b1e2-4084-b64e-ed5d580f735e")
-		(property "Reference" "U506"
+		(property "Reference" "U406"
 			(at 267.97 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8227,14 +8052,7 @@
 		(pin "6"
 			(uuid "2884df06-06b4-4676-ab81-fdb53f5433c8")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "U506")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "U406") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -8248,7 +8066,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "34b43e9c-6b59-49fd-86c6-e5e283b06d11")
-		(property "Reference" "#PWR0548"
+		(property "Reference" "#PWR0299"
 			(at 249.5837 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -8305,14 +8123,7 @@
 		(pin "1"
 			(uuid "42560203-d874-4b83-a69e-84e91bc62e5d")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0548")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0299") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -8325,7 +8136,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "38870e21-108c-46f5-93fd-2551221aca93")
-		(property "Reference" "R519"
+		(property "Reference" "R418"
 			(at 290.576 208.534 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8385,14 +8196,7 @@
 		(pin "2"
 			(uuid "18ffb835-ceab-4404-b470-8ad6581d5ed2")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "R519")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "R418") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -8405,7 +8209,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3a7623b0-36e7-45f5-9d6c-d76d5ffbaf1c")
-		(property "Reference" "C518"
+		(property "Reference" "C417"
 			(at 293.878 196.85 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8467,14 +8271,7 @@
 		(pin "2"
 			(uuid "a7f47eef-31aa-4083-88cb-a689495f31d9")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "C518")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "C417") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -8487,7 +8284,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3c28c6c2-20c6-41f9-be88-cff4edb919c2")
-		(property "Reference" "R507"
+		(property "Reference" "R406"
 			(at 129.286 215.646 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8547,14 +8344,7 @@
 		(pin "2"
 			(uuid "b0753667-dc30-4364-8d5e-c1153e2dee58")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "R507")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "R406") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -8567,7 +8357,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3da4dff3-c1b4-44bd-abbf-5653f7003ca0")
-		(property "Reference" "R530"
+		(property "Reference" "R429"
 			(at 312.674 144.526 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8627,14 +8417,7 @@
 		(pin "2"
 			(uuid "2e654393-5259-49ff-9e19-1997868ae605")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "R530")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "R429") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -8648,7 +8431,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3df5d0a4-c292-46ee-934d-eac57a74db2e")
-		(property "Reference" "#PWR0530"
+		(property "Reference" "#PWR0298"
 			(at 96.52 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -8705,14 +8488,7 @@
 		(pin "1"
 			(uuid "a04a38f6-9254-46a0-bbef-bc65b3236b35")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0530")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0298") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -8725,7 +8501,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3e8402e8-96b2-437b-95db-7f85bc0eb731")
-		(property "Reference" "R523"
+		(property "Reference" "R422"
 			(at 246.126 124.714 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8785,14 +8561,7 @@
 		(pin "2"
 			(uuid "b893f397-1058-45a7-8a30-25b81efb263c")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "R523")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "R422") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -8806,7 +8575,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3ece48c9-5ead-4e93-96ab-8c59b0d4238a")
-		(property "Reference" "C513"
+		(property "Reference" "C412"
 			(at 209.296 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8868,14 +8637,7 @@
 		(pin "2"
 			(uuid "a19155ab-6b0d-4709-a77e-eb566f0ec051")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "C513")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "C412") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -8888,7 +8650,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3fd9994d-dd81-4907-8056-8aacc96fb816")
-		(property "Reference" "C501"
+		(property "Reference" "C201"
 			(at 246.126 76.708 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8950,14 +8712,7 @@
 		(pin "2"
 			(uuid "d8a50d63-b76e-42fb-8f65-e75bf242a110")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "C501")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "C201") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -8972,7 +8727,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4127d03f-ff96-407c-9356-69636d2156a7")
-		(property "Reference" "#PWR0517"
+		(property "Reference" "#PWR0297"
 			(at 176.53 219.71 0)
 			(hide yes)
 			(show_name no)
@@ -9030,14 +8785,7 @@
 		(pin "1"
 			(uuid "21dab5b7-0742-422c-9129-47933f17d49c")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0517")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0297") (unit 1))))
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
@@ -9050,7 +8798,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4204cea0-cb07-4818-9e67-e85d628ccd3b")
-		(property "Reference" "TP502"
+		(property "Reference" "TP402"
 			(at 187.706 127.762 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9108,14 +8856,7 @@
 		(pin "1"
 			(uuid "08116987-1ceb-4a95-bd69-8104ddc38d6c")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "TP502")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "TP402") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:+3V3")
@@ -9129,7 +8870,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "423b9c14-beff-4c8c-b8c3-2246339e97f7")
-		(property "Reference" "#PWR0524"
+		(property "Reference" "#PWR0296"
 			(at 199.39 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -9187,14 +8928,7 @@
 		(pin "1"
 			(uuid "ed9a83c2-2aac-49c7-83c7-4c8a5cb04717")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0524")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0296") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -9207,7 +8941,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "43097f51-ed2b-411d-9811-07c66c470c0e")
-		(property "Reference" "R517"
+		(property "Reference" "R416"
 			(at 130.048 166.116 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9267,14 +9001,7 @@
 		(pin "2"
 			(uuid "640f384f-db1d-4533-86e8-49efd2e09e07")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "R517")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "R416") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:L")
@@ -9287,7 +9014,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4502201d-cedc-4f08-b0da-9ec79fbe5ee0")
-		(property "Reference" "L502"
+		(property "Reference" "L402"
 			(at 127 147.574 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9347,14 +9074,7 @@
 		(pin "1"
 			(uuid "b99be37a-17d3-4e1d-9ee4-34aa6ddcf072")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "L502")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "L402") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -9367,7 +9087,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "454182eb-6008-4fcf-affb-c5f157c4402a")
-		(property "Reference" "R533"
+		(property "Reference" "R432"
 			(at 151.384 56.642 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9427,14 +9147,7 @@
 		(pin "2"
 			(uuid "5f10f83c-8f97-43eb-a120-064f09e5ee0d")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "R533")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "R432") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -9449,7 +9162,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4b828f3f-d66c-4db5-8b6b-e5cbab7d9834")
-		(property "Reference" "#PWR0510"
+		(property "Reference" "#PWR0295"
 			(at 189.23 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -9506,14 +9219,7 @@
 		(pin "1"
 			(uuid "982d4935-20fd-4191-8ef5-5132d70daf30")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0510")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0295") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:+1V8")
@@ -9527,7 +9233,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4bfe0ff7-0dad-415e-83e0-d7bfe2e5ea47")
-		(property "Reference" "#PWR0559"
+		(property "Reference" "#PWR0294"
 			(at 95.25 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -9585,14 +9291,7 @@
 		(pin "1"
 			(uuid "f034271d-2acb-4e1a-b2ef-341ded1228f7")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0559")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0294") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -9606,7 +9305,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4c08417e-2ad9-4bc7-8bcc-41d13595f253")
-		(property "Reference" "#PWR0518"
+		(property "Reference" "#PWR0293"
 			(at 127 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -9663,14 +9362,7 @@
 		(pin "1"
 			(uuid "1bdb75a4-0fe2-4239-9cba-39a6a399bc6e")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0518")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0293") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -9683,7 +9375,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4d527acb-2671-4910-a699-9ad281ae8954")
-		(property "Reference" "C508"
+		(property "Reference" "C407"
 			(at 116.84 219.456 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9745,14 +9437,7 @@
 		(pin "2"
 			(uuid "eaf3a80e-1494-4a29-b59b-5278fcaac20c")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "C508")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "C407") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:D_Zener")
@@ -9765,7 +9450,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4e6f489a-5cfb-4df0-b301-98663fcae2f1")
-		(property "Reference" "D501"
+		(property "Reference" "D201"
 			(at 221.996 79.502 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9827,14 +9512,7 @@
 		(pin "2"
 			(uuid "1cfe2ea9-30cf-4632-900c-ee512e4f2c8a")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "D501")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "D201") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -9849,7 +9527,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4fec7f1e-381f-4bb4-a76d-be7a1c496dfe")
-		(property "Reference" "#PWR0509"
+		(property "Reference" "#PWR0292"
 			(at 201.93 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -9906,14 +9584,7 @@
 		(pin "1"
 			(uuid "44bfdc98-c929-4d3d-a77f-1036135e2059")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0509")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0292") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -9926,7 +9597,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4ffabcc0-f71c-46f0-bb49-629b0a547404")
-		(property "Reference" "C525"
+		(property "Reference" "C424"
 			(at 301.498 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9988,14 +9659,7 @@
 		(pin "2"
 			(uuid "023b4570-1799-4d25-af70-fd831c2532f2")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "C525")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "C424") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -10008,7 +9672,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "50bbb6df-c14c-4467-9838-673a48377086")
-		(property "Reference" "R514"
+		(property "Reference" "R413"
 			(at 101.346 114.554 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10068,14 +9732,7 @@
 		(pin "2"
 			(uuid "9c0732b6-ea01-45e0-9388-308c9ff18db7")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "R514")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "R413") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -10088,7 +9745,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "549ad8f4-6019-4930-970a-cc42bdbcb64e")
-		(property "Reference" "C526"
+		(property "Reference" "C425"
 			(at 242.7257 148.336 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10150,14 +9807,7 @@
 		(pin "2"
 			(uuid "7d11c351-c541-4b24-a09b-3c924e91153f")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "C526")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "C425") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:+5V")
@@ -10171,7 +9821,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "54fa3dad-fb2d-4578-99c6-e58d914f2aea")
-		(property "Reference" "#PWR0541"
+		(property "Reference" "#PWR0291"
 			(at 248.92 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -10228,14 +9878,7 @@
 		(pin "1"
 			(uuid "aed1fad5-b931-4de6-a894-44d8c83a9ea4")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0541")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0291") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -10249,7 +9892,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5a9566c6-1a43-45e4-992d-44ec8d39a54c")
-		(property "Reference" "#PWR0540"
+		(property "Reference" "#PWR0290"
 			(at 309.88 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -10306,14 +9949,7 @@
 		(pin "1"
 			(uuid "df1fceb1-4824-4808-8847-3265174b840e")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0540")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0290") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -10326,7 +9962,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5c6b095b-7ebd-4806-b7ec-293db815003f")
-		(property "Reference" "C522"
+		(property "Reference" "C421"
 			(at 243.9957 106.426 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10388,14 +10024,7 @@
 		(pin "2"
 			(uuid "3dac4f51-53f2-40e6-9043-70c7711bba10")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "C522")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "C421") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -10409,7 +10038,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5cd59a62-3ef1-46b7-bffe-870a290268ca")
-		(property "Reference" "#PWR0501"
+		(property "Reference" "#PWR0289"
 			(at 243.84 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -10466,14 +10095,7 @@
 		(pin "1"
 			(uuid "5ff1c77f-4917-45a7-b250-17574f4f50d3")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0501")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0289") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -10486,7 +10108,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "659e6692-1859-4747-aaad-f3689e4f8b22")
-		(property "Reference" "#PWR0506"
+		(property "Reference" "#PWR0288"
 			(at 115.57 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -10543,14 +10165,7 @@
 		(pin "1"
 			(uuid "e9ede1d2-20c7-45eb-bdaf-9bbeaa236932")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0506")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0288") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -10563,7 +10178,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "65be391d-2fee-4b76-a26d-75a577e1bbfd")
-		(property "Reference" "C517"
+		(property "Reference" "C416"
 			(at 114.808 149.098 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10625,14 +10240,7 @@
 		(pin "2"
 			(uuid "1da96231-a9b2-48fe-9181-e6ce2bfd3dcc")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "C517")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "C416") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -10646,7 +10254,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "66aef731-5836-486e-8d79-d902c3f25be9")
-		(property "Reference" "#PWR0527"
+		(property "Reference" "#PWR0287"
 			(at 123.19 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -10703,14 +10311,7 @@
 		(pin "1"
 			(uuid "cb9ba395-f7dd-4b05-8856-53fa8e58798a")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0527")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0287") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:+3V3")
@@ -10724,7 +10325,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "67018009-c2ef-42bd-84db-7c0f6f093185")
-		(property "Reference" "#PWR0511"
+		(property "Reference" "#PWR0286"
 			(at 217.17 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -10782,14 +10383,7 @@
 		(pin "1"
 			(uuid "84161c63-ec53-4c1f-be2b-b09fa5abb5c6")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0511")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0286") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -10802,7 +10396,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "680b4bec-6062-482e-9f0b-1769a9ed71e6")
-		(property "Reference" "R509"
+		(property "Reference" "R408"
 			(at 121.92 237.744 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10862,14 +10456,7 @@
 		(pin "2"
 			(uuid "77b534e6-3be2-4172-8850-36b24b9022c6")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "R509")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "R408") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -10882,7 +10469,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6e69118a-f574-4873-9a9a-474a852c4929")
-		(property "Reference" "C516"
+		(property "Reference" "C415"
 			(at 245.2657 195.326 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10944,14 +10531,7 @@
 		(pin "2"
 			(uuid "feb1d1d0-f56b-441f-8d0f-ce16ce96635d")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "C516")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "C415") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -10964,7 +10544,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6f9f7198-4126-4180-8dfe-2b8603836814")
-		(property "Reference" "C514"
+		(property "Reference" "C413"
 			(at 125.984 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11026,14 +10606,7 @@
 		(pin "2"
 			(uuid "012db748-b20f-4b11-97ac-7a13c91fa241")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "C514")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "C413") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -11046,7 +10619,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6fd75ffa-d351-40cb-ac3e-8cc209b73ed8")
-		(property "Reference" "R506"
+		(property "Reference" "R405"
 			(at 93.726 214.376 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11106,14 +10679,7 @@
 		(pin "2"
 			(uuid "0fc43d69-e54b-48de-a6c4-d41b8fc776e4")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "R506")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "R405") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -11128,7 +10694,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "722d5aee-142a-423d-8746-6dc59fff5b68")
-		(property "Reference" "#PWR0526"
+		(property "Reference" "#PWR0285"
 			(at 212.09 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -11185,14 +10751,7 @@
 		(pin "1"
 			(uuid "2f179d7e-f446-47cc-a2fa-8073e9caabf9")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0526")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0285") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -11207,7 +10766,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "728b0020-5688-4d0c-a068-94d158427654")
-		(property "Reference" "#PWR0525"
+		(property "Reference" "#PWR0284"
 			(at 199.39 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -11264,14 +10823,7 @@
 		(pin "1"
 			(uuid "f09a745f-d46f-47cd-a552-1cd5335e5151")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0525")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0284") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -11285,7 +10837,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "748c6fc0-7e09-47ae-9586-83747efe2580")
-		(property "Reference" "#PWR0537"
+		(property "Reference" "#PWR0283"
 			(at 294.64 227.33 0)
 			(hide yes)
 			(show_name no)
@@ -11342,14 +10894,7 @@
 		(pin "1"
 			(uuid "cb2019d0-2cf1-4c4e-8dfb-074a8dd3cbae")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0537")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0283") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -11362,7 +10907,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "74b28ec9-6e56-4bfb-8dd0-a6996cf7ecd9")
-		(property "Reference" "R521"
+		(property "Reference" "R420"
 			(at 290.576 216.154 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11422,14 +10967,7 @@
 		(pin "2"
 			(uuid "56ebf23d-671c-49e8-9a52-dcd786446752")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "R521")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "R420") (unit 1))))
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
@@ -11443,7 +10981,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "76f4f7b0-f112-46a1-ba1e-5f459d0446bd")
-		(property "Reference" "TP501"
+		(property "Reference" "TP401"
 			(at 205.74 203.9619 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11501,14 +11039,7 @@
 		(pin "1"
 			(uuid "ecaf0afe-6a12-4601-ac8c-36deca2e859d")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "TP501")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "TP401") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -11521,7 +11052,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7822d0c7-2865-49df-a43c-31501400ed15")
-		(property "Reference" "C527"
+		(property "Reference" "C426"
 			(at 291.338 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11583,14 +11114,7 @@
 		(pin "2"
 			(uuid "24e1dc2e-a295-40f0-a0d7-0c88c3d889c0")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "C527")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "C426") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -11605,7 +11129,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7ade89d5-6c8b-40e5-a8cf-24f5c4c39575")
-		(property "Reference" "#PWR0522"
+		(property "Reference" "#PWR0282"
 			(at 184.15 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -11663,14 +11187,7 @@
 		(pin "1"
 			(uuid "35db3658-9b7e-4e70-b05a-d64804f01561")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0522")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0282") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -11683,7 +11200,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7c0a0ece-6f3d-4a61-86a9-992bd976bd3a")
-		(property "Reference" "R525"
+		(property "Reference" "R424"
 			(at 289.306 127.254 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11743,14 +11260,7 @@
 		(pin "2"
 			(uuid "cb2ce0c3-285d-4294-8dec-186e5887e287")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "R525")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "R424") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -11764,7 +11274,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7d8e6803-1c5c-4f4a-b823-5df0f0f741b3")
-		(property "Reference" "#PWR0528"
+		(property "Reference" "#PWR0281"
 			(at 110.49 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -11821,14 +11331,7 @@
 		(pin "1"
 			(uuid "65d3d987-2564-4041-98d5-48fae4f3d4d9")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0528")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0281") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -11841,7 +11344,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7ec67773-f20e-4f3f-aa54-889da99f9569")
-		(property "Reference" "R503"
+		(property "Reference" "R402"
 			(at 186.436 207.264 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11901,14 +11404,7 @@
 		(pin "2"
 			(uuid "55f566eb-fcbf-4aff-a4de-70fc81cf615a")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "R503")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "R402") (unit 1))))
 	)
 	(symbol
 		(lib_id "ADP1755ACPZ-R7:ADP1755ACPZ-R7")
@@ -11922,7 +11418,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7efa16b4-c56f-4f3e-9ae2-04ab2fce58ad")
-		(property "Reference" "U503"
+		(property "Reference" "U403"
 			(at 128.27 31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12126,14 +11622,7 @@
 		(pin "15"
 			(uuid "79a0fac9-ce8d-4bc5-81a3-ac9b6bf6de42")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "U503")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "U403") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:+5V")
@@ -12147,7 +11636,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8095f97e-800e-4918-9d72-13d7b06570ce")
-		(property "Reference" "#PWR0534"
+		(property "Reference" "#PWR0280"
 			(at 247.65 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -12205,14 +11694,7 @@
 		(pin "1"
 			(uuid "9abf2643-c3e0-4a94-97dc-9a98e340484c")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0534")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0280") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -12225,7 +11707,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "818cd5c9-e78a-4021-94c9-efd39a0a66e3")
-		(property "Reference" "R508"
+		(property "Reference" "R407"
 			(at 100.33 223.774 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12285,14 +11767,7 @@
 		(pin "2"
 			(uuid "f784f10f-1f10-42c3-b1bb-72f594c604e7")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "R508")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "R407") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -12305,7 +11780,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "81aa873c-48a8-44d1-9fb4-352b6575891b")
-		(property "Reference" "R531"
+		(property "Reference" "R430"
 			(at 100.584 59.182 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12365,14 +11840,7 @@
 		(pin "2"
 			(uuid "0c3d8725-38b9-4220-8eb0-d21bbf9760e5")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "R531")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "R430") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -12385,7 +11853,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "81d727ab-aa42-4978-b6bb-c413758fbcad")
-		(property "Reference" "C528"
+		(property "Reference" "C427"
 			(at 302.006 163.83 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12447,14 +11915,7 @@
 		(pin "2"
 			(uuid "ec83b8f4-9486-4b1e-bdc1-7c17a81a38c6")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "C528")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "C427") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:+1V8")
@@ -12468,7 +11929,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "82a8b687-21bd-4f97-9016-dc1ca11d141c")
-		(property "Reference" "#PWR0554"
+		(property "Reference" "#PWR0279"
 			(at 314.96 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -12526,14 +11987,7 @@
 		(pin "1"
 			(uuid "a60a940f-2491-4736-b766-6d21a9209016")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0554")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0279") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:+3V3")
@@ -12547,7 +12001,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "89365242-12d6-416a-a640-652fd20d51e6")
-		(property "Reference" "#PWR0555"
+		(property "Reference" "#PWR0278"
 			(at 316.23 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -12605,14 +12059,7 @@
 		(pin "1"
 			(uuid "973e15c8-0bd8-4a57-a87f-a28f8aa89a53")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0555")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0278") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -12626,7 +12073,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8952dfa4-9a6f-4701-95c2-1fe0203370d9")
-		(property "Reference" "C511"
+		(property "Reference" "C410"
 			(at 181.102 118.618 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12688,14 +12135,7 @@
 		(pin "2"
 			(uuid "92c14bb7-fc24-434e-ae0f-33be01e652b0")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "C511")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "C410") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -12708,7 +12148,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8a33e14c-82aa-4b36-ac41-643be760d1e9")
-		(property "Reference" "R515"
+		(property "Reference" "R414"
 			(at 130.048 158.496 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12768,14 +12208,7 @@
 		(pin "2"
 			(uuid "fad0c444-b7e9-41ee-a12c-20572e57ecc0")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "R515")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "R414") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -12788,7 +12221,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8b4c7c7f-7683-42ef-a8c4-ffe118e03ec7")
-		(property "Reference" "C532"
+		(property "Reference" "C431"
 			(at 90.424 43.942 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12850,14 +12283,7 @@
 		(pin "2"
 			(uuid "6804392a-13a4-4c9d-9802-7e20c730b83c")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "C532")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "C431") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -12870,7 +12296,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8fafbfd0-e1ad-4eb3-8b9b-56c81879efef")
-		(property "Reference" "R511"
+		(property "Reference" "R410"
 			(at 131.572 238.252 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12930,14 +12356,7 @@
 		(pin "2"
 			(uuid "bbad8601-0c67-4c79-b375-4b1d8d1045e4")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "R511")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "R410") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -12950,7 +12369,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9044c190-bbef-4c43-9dcd-54af0b3df020")
-		(property "Reference" "R522"
+		(property "Reference" "R421"
 			(at 247.396 213.614 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13010,14 +12429,7 @@
 		(pin "2"
 			(uuid "fe5b5155-7897-482d-bae5-f18e23374488")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "R522")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "R421") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -13030,7 +12442,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "91734d01-89f3-405f-9a26-82af58feb660")
-		(property "Reference" "C529"
+		(property "Reference" "C428"
 			(at 300.228 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13092,14 +12504,7 @@
 		(pin "2"
 			(uuid "ea4f4bf3-0179-4f18-859a-6bd99dd23195")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "C529")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "C428") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -13113,7 +12518,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "995ce4e3-d0b4-415f-91a2-71ca43401349")
-		(property "Reference" "#PWR0544"
+		(property "Reference" "#PWR0277"
 			(at 250.8537 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -13170,14 +12575,7 @@
 		(pin "1"
 			(uuid "53726d0d-edb8-41f3-b4ac-b140a31d9996")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0544")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0277") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -13191,7 +12589,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9a92bfce-72e5-4adb-ad11-da9606150e60")
-		(property "Reference" "#PWR0508"
+		(property "Reference" "#PWR0276"
 			(at 177.8 191.77 0)
 			(hide yes)
 			(show_name no)
@@ -13249,14 +12647,7 @@
 		(pin "1"
 			(uuid "309a95f4-ee56-45d5-bc34-448632d63aa0")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0508")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0276") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -13270,7 +12661,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9bc01193-71c2-4ecf-b980-69f65233300a")
-		(property "Reference" "#PWR0560"
+		(property "Reference" "#PWR0275"
 			(at 97.79 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -13327,14 +12718,7 @@
 		(pin "1"
 			(uuid "03d436f3-1b96-4085-99d4-9c60571895e4")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0560")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0275") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -13348,7 +12732,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9c9434e4-0eb6-4bb4-92e0-45e4769e189c")
-		(property "Reference" "C504"
+		(property "Reference" "C403"
 			(at 179.07 194.564 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13410,14 +12794,7 @@
 		(pin "2"
 			(uuid "c954e749-5003-475e-9085-85cc8d386c0b")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "C504")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "C403") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -13431,7 +12808,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9f7cc91c-750f-4740-abe2-2ed61d455168")
-		(property "Reference" "#PWR0546"
+		(property "Reference" "#PWR0274"
 			(at 293.37 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -13488,14 +12865,7 @@
 		(pin "1"
 			(uuid "68c7c7a5-287b-4e9c-b25c-8967cf834ffd")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0546")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0274") (unit 1))))
 	)
 	(symbol
 		(lib_id "LM61460AFSQRJRRQ1:LM61460AFSQRJRRQ1")
@@ -13509,7 +12879,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a49f655d-3574-4486-9d3a-7526eb65598e")
-		(property "Reference" "U504"
+		(property "Reference" "U404"
 			(at 160.02 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13728,14 +13098,7 @@
 		(pin "5"
 			(uuid "d8964fde-0957-4b54-a436-3eef454d1ad4")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "U504")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "U404") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -13748,7 +13111,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a6d8f59f-4ea9-4fd5-8e97-db4965efefc8")
-		(property "Reference" "R527"
+		(property "Reference" "R426"
 			(at 244.856 166.624 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13808,14 +13171,7 @@
 		(pin "2"
 			(uuid "ceb6b025-19f6-412c-9095-caa4784f3f05")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "R527")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "R426") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -13829,7 +13185,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a76635b0-b8ca-48b9-95af-c6bb192c34db")
-		(property "Reference" "#PWR0505"
+		(property "Reference" "#PWR0273"
 			(at 102.87 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -13886,14 +13242,7 @@
 		(pin "1"
 			(uuid "a54687b9-7ce1-4279-ae9f-a491c5061d03")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0505")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0273") (unit 1))))
 	)
 	(symbol
 		(lib_id "Regulator_Switching:TPS62823DLC")
@@ -13907,7 +13256,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a769123a-dedc-4d5d-80d8-ceb663b9e494")
-		(property "Reference" "U502"
+		(property "Reference" "U402"
 			(at 270.51 186.69 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13986,14 +13335,7 @@
 		(pin "6"
 			(uuid "02528796-aa42-4560-b24d-e80141765c9c")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "U502")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "U402") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -14008,7 +13350,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a83bdaa2-a3bc-4ab8-a0cf-13b5288884d1")
-		(property "Reference" "#PWR0521"
+		(property "Reference" "#PWR0272"
 			(at 135.89 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -14066,14 +13408,7 @@
 		(pin "1"
 			(uuid "9547c42b-c518-4362-8916-54e6c93d86fe")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0521")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0272") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -14087,7 +13422,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a988328c-8e64-4a27-9914-8572bc8567c8")
-		(property "Reference" "#PWR0545"
+		(property "Reference" "#PWR0271"
 			(at 269.24 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -14144,14 +13479,7 @@
 		(pin "1"
 			(uuid "06743a3c-bc7c-419f-ac1e-a3591c2ed70c")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0545")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0271") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -14166,7 +13494,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "acc98755-5f4c-4a40-9174-c1110599c2f2")
-		(property "Reference" "#PWR0529"
+		(property "Reference" "#PWR0270"
 			(at 128.27 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -14224,14 +13552,7 @@
 		(pin "1"
 			(uuid "4ee241ce-6a4b-46f8-b98c-73e4c4f66b48")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0529")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0270") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -14246,7 +13567,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ae0cda1e-89dd-49a2-bf0e-1f8d0b265687")
-		(property "Reference" "#PWR0523"
+		(property "Reference" "#PWR0269"
 			(at 195.58 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -14304,14 +13625,7 @@
 		(pin "1"
 			(uuid "dc4487c2-f861-4a67-8587-d0cf236a0468")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0523")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0269") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -14325,7 +13639,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ae272fda-327b-48cb-b11b-05753c8f8a13")
-		(property "Reference" "R501"
+		(property "Reference" "R201"
 			(at 213.36 67.3099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14387,14 +13701,7 @@
 		(pin "2"
 			(uuid "d0064c26-81dd-4f86-b15c-7ef5c182c20d")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "R501")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "R201") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -14407,7 +13714,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ae7c3727-57dd-415a-9da1-a3912c2545d8")
-		(property "Reference" "R510"
+		(property "Reference" "R409"
 			(at 130.81 251.714 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14467,14 +13774,7 @@
 		(pin "2"
 			(uuid "26ecb4e5-a74e-4c98-ae2c-86c46ec04333")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "R510")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "R409") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:+5V")
@@ -14488,7 +13788,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "afd0dd37-9496-4e11-b7e5-b8001041b0c9")
-		(property "Reference" "#PWR0516"
+		(property "Reference" "#PWR0268"
 			(at 99.06 226.06 0)
 			(hide yes)
 			(show_name no)
@@ -14546,14 +13846,7 @@
 		(pin "1"
 			(uuid "4f1a81bd-c0dd-4225-a63b-0a0883578371")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0516")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0268") (unit 1))))
 	)
 	(symbol
 		(lib_id "Regulator_Switching:TPS62823DLC")
@@ -14567,7 +13860,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b055efd2-ca0c-412a-9f6b-b66c85894676")
-		(property "Reference" "U505"
+		(property "Reference" "U405"
 			(at 269.24 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14646,14 +13939,7 @@
 		(pin "6"
 			(uuid "40959aae-ad3f-4034-affc-754c93d90cf9")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "U505")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "U405") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:+1V8")
@@ -14666,7 +13952,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b3dbc7cb-163b-4228-a618-31fe21a02fd3")
-		(property "Reference" "#PWR0556"
+		(property "Reference" "#PWR0267"
 			(at 104.14 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -14723,14 +14009,7 @@
 		(pin "1"
 			(uuid "2324f656-c8c9-4037-bcab-0983a55c5394")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0556")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0267") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -14744,7 +14023,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b4005792-4816-48d8-9e77-c67d792ae950")
-		(property "Reference" "C506"
+		(property "Reference" "C405"
 			(at 186.436 187.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14806,14 +14085,7 @@
 		(pin "2"
 			(uuid "9e877db2-b253-4cd1-9a61-ace19a0b944f")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "C506")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "C405") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -14827,7 +14099,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b55bffe5-6080-448c-8b30-f34ffc1e5094")
-		(property "Reference" "#PWR0553"
+		(property "Reference" "#PWR0266"
 			(at 307.34 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -14884,14 +14156,7 @@
 		(pin "1"
 			(uuid "759094dd-7180-4239-8a7b-1d99bf53b134")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0553")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0266") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -14905,7 +14170,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b6b14c3b-e566-45aa-a69f-64d546b06c3f")
-		(property "Reference" "#PWR0513"
+		(property "Reference" "#PWR0265"
 			(at 119.38 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -14963,14 +14228,7 @@
 		(pin "1"
 			(uuid "857a6220-1d0e-4862-9843-740a59e90389")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0513")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0265") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -14984,7 +14242,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b81b956f-68d1-4edd-aa89-0f96b5c21801")
-		(property "Reference" "#PWR0515"
+		(property "Reference" "#PWR0264"
 			(at 105.41 237.49 0)
 			(hide yes)
 			(show_name no)
@@ -15041,14 +14299,7 @@
 		(pin "1"
 			(uuid "fe8c53fe-db60-41fe-81ac-ea2c3a07b597")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0515")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0264") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -15061,7 +14312,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b841c487-1f2c-421a-a611-747e46894a0e")
-		(property "Reference" "R528"
+		(property "Reference" "R427"
 			(at 288.036 161.544 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15121,14 +14372,7 @@
 		(pin "2"
 			(uuid "d63a324a-e4d0-41fb-90c4-d70413d7df67")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "R528")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "R427") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -15141,7 +14385,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bec81a49-6e49-4a22-bf64-13a1dcd94822")
-		(property "Reference" "R524"
+		(property "Reference" "R423"
 			(at 289.306 119.634 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15201,14 +14445,7 @@
 		(pin "2"
 			(uuid "fd97cb2c-f499-4a39-be34-46c5dc5c2063")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "R524")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "R423") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -15221,7 +14458,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bf211aab-6c56-4d95-927f-033276a7c95a")
-		(property "Reference" "C521"
+		(property "Reference" "C420"
 			(at 302.768 196.85 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15283,14 +14520,7 @@
 		(pin "2"
 			(uuid "11a943d4-9c55-4d1a-8b9c-ec0c648638cf")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "C521")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "C420") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -15304,7 +14534,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c3557de7-bd2f-41d0-bc33-13787229d19d")
-		(property "Reference" "#PWR0549"
+		(property "Reference" "#PWR0263"
 			(at 308.61 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -15361,14 +14591,7 @@
 		(pin "1"
 			(uuid "3b7520cd-9c67-47e5-a9aa-b576618851a6")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0549")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0263") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -15381,7 +14604,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c3d2d77b-0b32-4977-bcb7-4f9359623983")
-		(property "Reference" "R502"
+		(property "Reference" "R401"
 			(at 216.916 204.724 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15441,14 +14664,7 @@
 		(pin "2"
 			(uuid "250ec018-2829-45cf-9517-83f465d906b9")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "R502")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "R401") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -15461,7 +14677,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cc479ede-300e-413a-98f0-19ad1686a62b")
-		(property "Reference" "R532"
+		(property "Reference" "R431"
 			(at 169.164 44.196 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15521,14 +14737,7 @@
 		(pin "2"
 			(uuid "375f893d-510d-402f-913c-f73a0c1efba4")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "R532")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "R431") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -15543,7 +14752,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ccf6a49a-8dd4-4aa0-a16f-0186125a2c92")
-		(property "Reference" "#PWR0520"
+		(property "Reference" "#PWR0262"
 			(at 184.15 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -15601,14 +14810,7 @@
 		(pin "1"
 			(uuid "1e373bdb-59f8-4c90-9033-999eee2e7c62")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0520")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0262") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -15623,7 +14825,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d11e06e4-096f-486c-b8dd-677d5d84d54a")
-		(property "Reference" "#PWR0512"
+		(property "Reference" "#PWR0261"
 			(at 180.34 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -15680,14 +14882,7 @@
 		(pin "1"
 			(uuid "9a8116b0-cee9-4f75-bb34-766b24f39554")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0512")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0261") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -15702,7 +14897,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d21c61e7-59b0-48ee-a087-176e7ee0f454")
-		(property "Reference" "#PWR0519"
+		(property "Reference" "#PWR0260"
 			(at 184.15 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -15760,14 +14955,7 @@
 		(pin "1"
 			(uuid "4fd3a2eb-23b8-4560-ae96-eb2edeb6d84c")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0519")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0260") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -15780,7 +14968,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d4c5336d-7b49-4acf-b666-ce41d2fcc207")
-		(property "Reference" "C509"
+		(property "Reference" "C408"
 			(at 107.188 229.108 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15842,14 +15030,7 @@
 		(pin "2"
 			(uuid "ea3a5d07-b933-4684-9341-e888489fca86")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "C509")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "C408") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -15862,7 +15043,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d5cad7e1-e57f-48dd-a82f-54cdfb4c45ae")
-		(property "Reference" "C510"
+		(property "Reference" "C409"
 			(at 111.252 241.046 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15924,14 +15105,7 @@
 		(pin "2"
 			(uuid "03ace416-5492-4ac2-93cf-4e87b16c52ff")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "C510")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "C409") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -15944,7 +15118,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d84eff6e-0ae0-497f-9934-d8827e8d869a")
-		(property "Reference" "R520"
+		(property "Reference" "R419"
 			(at 136.906 135.636 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16004,14 +15178,7 @@
 		(pin "2"
 			(uuid "9d6f469c-5aa4-4ef1-ac71-b6dd3dad0965")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "R520")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "R419") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -16025,7 +15192,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d9dc43bf-7d09-44fa-9294-c0217384a14a")
-		(property "Reference" "#PWR0557"
+		(property "Reference" "#PWR0259"
 			(at 163.83 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -16082,14 +15249,7 @@
 		(pin "1"
 			(uuid "8c068202-bd17-420d-836f-54fae17c25c7")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0557")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0259") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:L")
@@ -16102,7 +15262,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dab8a975-f543-4e8b-8648-e873b3dea557")
-		(property "Reference" "L503"
+		(property "Reference" "L403"
 			(at 284.48 195.834 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16173,14 +15333,7 @@
 		(pin "1"
 			(uuid "5d6f76b5-b09a-415e-89b6-25f869ff232f")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "L503")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "L403") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:L")
@@ -16193,7 +15346,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dfd0136e-e6ad-4a77-ae30-5d2192b276de")
-		(property "Reference" "L505"
+		(property "Reference" "L405"
 			(at 281.94 148.844 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16264,14 +15417,7 @@
 		(pin "1"
 			(uuid "09fa12b7-f88e-430e-a73a-5c8f1a818a02")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "L505")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "L405") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:Fuse")
@@ -16285,7 +15431,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e04a951f-cfa6-4a61-9124-15debb75c9d5")
-		(property "Reference" "F501"
+		(property "Reference" "F201"
 			(at 196.85 76.2 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16345,14 +15491,7 @@
 		(pin "2"
 			(uuid "46ae6c8c-1eb5-4777-8dc6-fbd32cba61b1")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "F501")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "F201") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -16366,7 +15505,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e354f97a-b9ce-4f63-9eac-d007ace6b934")
-		(property "Reference" "#PWR0533"
+		(property "Reference" "#PWR0258"
 			(at 252.1237 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -16423,14 +15562,7 @@
 		(pin "1"
 			(uuid "0a392f06-d2ba-4d04-9c8b-13c26495a406")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0533")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0258") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -16444,7 +15576,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e36d153a-5c0b-47f0-a118-c935cab4941a")
-		(property "Reference" "#PWR0551"
+		(property "Reference" "#PWR0257"
 			(at 292.1 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -16501,14 +15633,7 @@
 		(pin "1"
 			(uuid "5c199918-a150-423a-a51e-5a465b013bc5")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0551")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0257") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:D_Zener")
@@ -16522,7 +15647,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e43e07e4-abcd-4c05-a84e-439829c5eef9")
-		(property "Reference" "D502"
+		(property "Reference" "D202"
 			(at 233.68 77.4699 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16584,14 +15709,7 @@
 		(pin "2"
 			(uuid "0b34a88e-2f69-4279-9bd4-6926eb37a94d")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "D502")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "D202") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -16604,7 +15722,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e4e297e3-9a43-4571-a325-af6b6056aa70")
-		(property "Reference" "C515"
+		(property "Reference" "C414"
 			(at 113.284 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16666,14 +15784,7 @@
 		(pin "2"
 			(uuid "ddbbbd3c-8d88-4df5-8796-a80c33412cb3")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "C515")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "C414") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -16686,7 +15797,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e6cca1f8-0262-4c69-a2a2-507724980dc1")
-		(property "Reference" "R534"
+		(property "Reference" "R433"
 			(at 151.384 73.152 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16746,14 +15857,7 @@
 		(pin "2"
 			(uuid "c552d14a-9cbd-4bab-aec8-40c0cd9d0d09")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "R534")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "R433") (unit 1))))
 	)
 	(symbol
 		(lib_id "LM61460AFSQRJRRQ1:LM61460AFSQRJRRQ1")
@@ -16767,7 +15871,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e91dc962-adae-456d-9e9f-de0f64105bbe")
-		(property "Reference" "U501"
+		(property "Reference" "U401"
 			(at 152.4 179.07 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16986,14 +16090,7 @@
 		(pin "5"
 			(uuid "94625a38-5489-4be1-af47-20e2d84afaf2")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "U501")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "U401") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -17006,7 +16103,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e9319ee6-efc3-4eaa-a50a-ad5d6f3c2a37")
-		(property "Reference" "C502"
+		(property "Reference" "C401"
 			(at 118.364 187.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17068,14 +16165,7 @@
 		(pin "2"
 			(uuid "193230fd-6777-4e46-bb05-7fdbaaaa388f")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "C502")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "C401") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:L")
@@ -17088,7 +16178,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "eb100738-8571-4cd1-bc6b-beb1a92112b7")
-		(property "Reference" "L504"
+		(property "Reference" "L404"
 			(at 283.21 106.934 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17159,14 +16249,7 @@
 		(pin "1"
 			(uuid "a482cf53-e960-4ef4-b3db-4b7904426a37")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "L504")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "L404") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -17180,7 +16263,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "eb71ac6a-8ddd-401f-9a57-71f1397ae6d7")
-		(property "Reference" "C512"
+		(property "Reference" "C411"
 			(at 196.596 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17242,14 +16325,7 @@
 		(pin "2"
 			(uuid "e5fac5d5-bd97-44f8-b347-ab6aa1e0c818")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "C512")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "C411") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:+5V")
@@ -17263,7 +16339,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "eb778a5e-b314-4614-bee3-524885fd2bbf")
-		(property "Reference" "#PWR0538"
+		(property "Reference" "#PWR0256"
 			(at 251.46 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -17320,14 +16396,7 @@
 		(pin "1"
 			(uuid "d9cc1ad8-3651-4aed-af2a-a90ed17b4a4f")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0538")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0256") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -17341,7 +16410,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ebad2404-41f1-4b26-a705-e63ef69be794")
-		(property "Reference" "#PWR0503"
+		(property "Reference" "#PWR0255"
 			(at 231.14 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -17398,14 +16467,7 @@
 		(pin "1"
 			(uuid "8037210e-82da-44eb-8ec5-2d4987c2ce30")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0503")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0255") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -17418,7 +16480,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ed0590e6-ccda-4034-9e6d-81d9b82cf5dc")
-		(property "Reference" "C524"
+		(property "Reference" "C423"
 			(at 303.276 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17480,14 +16542,7 @@
 		(pin "2"
 			(uuid "61621c1f-969f-459b-a7af-98c237505816")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "C524")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "C423") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -17501,7 +16556,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ed460a8a-eae6-408a-ac71-5c81826e3ac9")
-		(property "Reference" "C507"
+		(property "Reference" "C406"
 			(at 177.546 205.74 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17563,14 +16618,7 @@
 		(pin "2"
 			(uuid "77e7ad05-0686-4b8e-a07b-b1aea4047fc2")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "C507")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "C406") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -17584,7 +16632,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f3e168b7-24a8-4653-9d29-82c6bf14f606")
-		(property "Reference" "#PWR0558"
+		(property "Reference" "#PWR0254"
 			(at 154.94 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -17641,14 +16689,7 @@
 		(pin "1"
 			(uuid "9096e101-da25-4046-8af9-22d2e36b4a3c")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0558")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0254") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -17661,7 +16702,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f6eb6fd9-34d4-4ea6-99bf-778556873081")
-		(property "Reference" "R516"
+		(property "Reference" "R415"
 			(at 107.95 143.764 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17721,14 +16762,7 @@
 		(pin "2"
 			(uuid "18669703-7bd4-46a3-ba0e-913f6c8742d2")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "R516")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "R415") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -17742,7 +16776,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f9143346-4d54-4309-96e0-8ee1ac7eb988")
-		(property "Reference" "#PWR0531"
+		(property "Reference" "#PWR0253"
 			(at 113.03 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -17799,14 +16833,7 @@
 		(pin "1"
 			(uuid "09377b75-eb30-4d2c-bf6f-15cbd1396d82")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0531")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0253") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:+1V0")
@@ -17820,7 +16847,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fac07c37-b6dc-4441-b10c-c1bd7e07dd72")
-		(property "Reference" "#PWR0539"
+		(property "Reference" "#PWR0252"
 			(at 317.5 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -17878,14 +16905,7 @@
 		(pin "1"
 			(uuid "2697e860-ee4f-40f0-9a90-dca793e8fc7d")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR0539")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0252") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -17898,7 +16918,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fd31ffb5-dd0b-4a93-a228-05f3c2fe8cda")
-		(property "Reference" "C530"
+		(property "Reference" "C429"
 			(at 110.49 74.93 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17960,14 +16980,7 @@
 		(pin "2"
 			(uuid "0bbb726d-5983-4f1c-95d8-09a6b8520d16")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "C530")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "C429") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -17980,7 +16993,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fe7025f0-fb1c-45b2-904f-251a063e36a1")
-		(property "Reference" "C503"
+		(property "Reference" "C402"
 			(at 105.664 187.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18042,14 +17055,7 @@
 		(pin "2"
 			(uuid "75acad75-cb76-4590-9a56-daa03e73a08c")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "C503")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "C402") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -18062,7 +17068,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ff6e837d-5ffc-4f3c-b536-aae2da95f89a")
-		(property "Reference" "R518"
+		(property "Reference" "R417"
 			(at 315.214 191.516 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18122,14 +17128,7 @@
 		(pin "2"
 			(uuid "78a412a9-4dfd-4b11-8565-2ee8ce758259")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "R518")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "R417") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:+5V")
@@ -18143,7 +17142,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4cfe8db4-0889-4754-b764-7248e8fa25e0")
-		(property "Reference" "#PWR590"
+		(property "Reference" "#PWR0251"
 			(at 250.8537 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -18200,14 +17199,7 @@
 		(pin "1"
 			(uuid "d81d4ed4-9ff1-4505-904c-c63ecd9a4e9c")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR590")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0251") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:+5V")
@@ -18221,7 +17213,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f01ad023-6ac2-46c2-8981-e2dc020a96b2")
-		(property "Reference" "#PWR591"
+		(property "Reference" "#PWR0250"
 			(at 249.5837 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -18278,34 +17270,27 @@
 		(pin "1"
 			(uuid "5e30d22a-8bbf-4d51-87de-4afd2c48f1dc")
 		)
-		(instances
-			(project "skimmer"
-				(path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0"
-					(reference "#PWR591")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0250") (unit 1))))
 	)
 	(global_label "BATT_POS" (shape bidirectional) (at 189.23 82.55 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "d02eee2b-f635-44c0-81e1-984de6aa74c3"))
-	(symbol (lib_id "Device:C") (at 30.48 30.48 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "373cd3d0-44f2-47e0-8018-7b8a423227a9") (property "Reference" "C533" (at 33.02 29.21 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "22uF" (at 33.02 31.75 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Capacitor_SMD:C_1206_3216Metric" (at 30.48 30.48 0) (hide yes) (effects (font (size 1.27 1.27)))) (property "LCSC" "C12891" (at 30.48 30.48 0) (hide yes) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "2ef35fcf-b093-4238-8947-1b866c5a7762")) (pin "2" (uuid "c97313f3-5507-4ffb-8a4e-7acf45af4b94")) (instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "C533") (unit 1)))))
+	(symbol (lib_id "Device:C") (at 30.48 30.48 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "373cd3d0-44f2-47e0-8018-7b8a423227a9") (property "Reference" "C432" (at 33.02 29.21 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "22uF" (at 33.02 31.75 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Capacitor_SMD:C_1206_3216Metric" (at 30.48 30.48 0) (hide yes) (effects (font (size 1.27 1.27)))) (property "LCSC" "C12891" (at 30.48 30.48 0) (hide yes) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "2ef35fcf-b093-4238-8947-1b866c5a7762")) (pin "2" (uuid "c97313f3-5507-4ffb-8a4e-7acf45af4b94")) (instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "C432") (unit 1)))))
 	(wire (pts (xy 30.48 26.67) (xy 30.48 24.13)) (stroke (width 0) (type default)) (uuid "b0446e0d-683b-4138-b75c-126fab2c800b"))
-	(symbol (lib_id "power:+5V") (at 30.48 24.13 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "bbd8021c-0020-489e-8307-66aebd4fbc89") (property "Reference" "#PWR571" (at 30.48 21.59 0) (hide yes) (effects (font (size 1.27 1.27)))) (property "Value" "+5V" (at 30.48 26.669999999999998 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 30.48 24.13 0) (hide yes) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "7c0666e5-dc89-4a68-8d59-17601b4ef651")) (instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR571") (unit 1)))))
+	(symbol (lib_id "power:+5V") (at 30.48 24.13 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "bbd8021c-0020-489e-8307-66aebd4fbc89") (property "Reference" "#PWR0249" (at 30.48 21.59 0) (hide yes) (effects (font (size 1.27 1.27)))) (property "Value" "+5V" (at 30.48 26.669999999999998 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 30.48 24.13 0) (hide yes) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "7c0666e5-dc89-4a68-8d59-17601b4ef651")) (instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0249") (unit 1)))))
 	(wire (pts (xy 30.48 34.29) (xy 30.48 36.83)) (stroke (width 0) (type default)) (uuid "9908e5b2-bec1-48b8-ac14-7b0910651ded"))
-	(symbol (lib_id "power:GND") (at 30.48 36.83 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "e2e399a3-5417-41af-8413-cf5be822fef2") (property "Reference" "#PWR572" (at 30.48 34.29 0) (hide yes) (effects (font (size 1.27 1.27)))) (property "Value" "GND" (at 30.48 39.37 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 30.48 36.83 0) (hide yes) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "7d647cd7-d240-42fa-85d8-daa2af161b2b")) (instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR572") (unit 1)))))
-	(symbol (lib_id "Device:C") (at 48.26 30.48 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "61f9b368-8bd4-42f9-8d29-106e9676c20b") (property "Reference" "C534" (at 50.8 29.21 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "22uF" (at 50.8 31.75 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Capacitor_SMD:C_1206_3216Metric" (at 48.26 30.48 0) (hide yes) (effects (font (size 1.27 1.27)))) (property "LCSC" "C12891" (at 48.26 30.48 0) (hide yes) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "49e4d3c5-0baf-4b40-95cb-48fb7e61874e")) (pin "2" (uuid "f9576715-1a26-4c2e-8178-465710e74633")) (instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "C534") (unit 1)))))
+	(symbol (lib_id "power:GND") (at 30.48 36.83 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "e2e399a3-5417-41af-8413-cf5be822fef2") (property "Reference" "#PWR0248" (at 30.48 34.29 0) (hide yes) (effects (font (size 1.27 1.27)))) (property "Value" "GND" (at 30.48 39.37 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 30.48 36.83 0) (hide yes) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "7d647cd7-d240-42fa-85d8-daa2af161b2b")) (instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0248") (unit 1)))))
+	(symbol (lib_id "Device:C") (at 48.26 30.48 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "61f9b368-8bd4-42f9-8d29-106e9676c20b") (property "Reference" "C433" (at 50.8 29.21 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "22uF" (at 50.8 31.75 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Capacitor_SMD:C_1206_3216Metric" (at 48.26 30.48 0) (hide yes) (effects (font (size 1.27 1.27)))) (property "LCSC" "C12891" (at 48.26 30.48 0) (hide yes) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "49e4d3c5-0baf-4b40-95cb-48fb7e61874e")) (pin "2" (uuid "f9576715-1a26-4c2e-8178-465710e74633")) (instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "C433") (unit 1)))))
 	(wire (pts (xy 48.26 26.67) (xy 48.26 24.13)) (stroke (width 0) (type default)) (uuid "b92a46e8-c7f5-4706-94de-606b701a813d"))
-	(symbol (lib_id "power:+5V") (at 48.26 24.13 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "a255d84c-1a09-4a4a-bacf-73bec4e982fb") (property "Reference" "#PWR573" (at 48.26 21.59 0) (hide yes) (effects (font (size 1.27 1.27)))) (property "Value" "+5V" (at 48.26 26.669999999999998 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 48.26 24.13 0) (hide yes) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "f4dedf23-bbf0-4003-bcd1-02dd81d7e4c3")) (instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR573") (unit 1)))))
+	(symbol (lib_id "power:+5V") (at 48.26 24.13 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "a255d84c-1a09-4a4a-bacf-73bec4e982fb") (property "Reference" "#PWR0247" (at 48.26 21.59 0) (hide yes) (effects (font (size 1.27 1.27)))) (property "Value" "+5V" (at 48.26 26.669999999999998 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 48.26 24.13 0) (hide yes) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "f4dedf23-bbf0-4003-bcd1-02dd81d7e4c3")) (instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0247") (unit 1)))))
 	(wire (pts (xy 48.26 34.29) (xy 48.26 36.83)) (stroke (width 0) (type default)) (uuid "2b055437-388f-4a88-b10c-4073445af7d3"))
-	(symbol (lib_id "power:GND") (at 48.26 36.83 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "5e786c8d-5f1e-4db7-b4f3-361e7b8e60b2") (property "Reference" "#PWR574" (at 48.26 34.29 0) (hide yes) (effects (font (size 1.27 1.27)))) (property "Value" "GND" (at 48.26 39.37 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 48.26 36.83 0) (hide yes) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "be336c9a-ac2f-495d-9079-fa5366ae3674")) (instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR574") (unit 1)))))
-	(symbol (lib_id "Device:C") (at 66.04 30.48 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "4f55dce9-bb78-437c-871f-6eb5e99be3f7") (property "Reference" "C535" (at 68.58000000000001 29.21 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "22uF" (at 68.58000000000001 31.75 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Capacitor_SMD:C_1206_3216Metric" (at 66.04 30.48 0) (hide yes) (effects (font (size 1.27 1.27)))) (property "LCSC" "C12891" (at 66.04 30.48 0) (hide yes) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "375591e0-6d12-4fa6-bb08-c2052158f57c")) (pin "2" (uuid "5d103049-6841-4cdd-ab76-03e3de86fcc3")) (instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "C535") (unit 1)))))
+	(symbol (lib_id "power:GND") (at 48.26 36.83 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "5e786c8d-5f1e-4db7-b4f3-361e7b8e60b2") (property "Reference" "#PWR0246" (at 48.26 34.29 0) (hide yes) (effects (font (size 1.27 1.27)))) (property "Value" "GND" (at 48.26 39.37 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 48.26 36.83 0) (hide yes) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "be336c9a-ac2f-495d-9079-fa5366ae3674")) (instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0246") (unit 1)))))
+	(symbol (lib_id "Device:C") (at 66.04 30.48 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "4f55dce9-bb78-437c-871f-6eb5e99be3f7") (property "Reference" "C434" (at 68.58000000000001 29.21 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "22uF" (at 68.58000000000001 31.75 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Capacitor_SMD:C_1206_3216Metric" (at 66.04 30.48 0) (hide yes) (effects (font (size 1.27 1.27)))) (property "LCSC" "C12891" (at 66.04 30.48 0) (hide yes) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "375591e0-6d12-4fa6-bb08-c2052158f57c")) (pin "2" (uuid "5d103049-6841-4cdd-ab76-03e3de86fcc3")) (instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "C434") (unit 1)))))
 	(wire (pts (xy 66.04 26.67) (xy 66.04 24.13)) (stroke (width 0) (type default)) (uuid "1cbc1207-5a10-4bc6-abe6-35a09a055733"))
-	(symbol (lib_id "power:+5V") (at 66.04 24.13 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "fab32550-73dc-4683-942c-941142bbe55b") (property "Reference" "#PWR575" (at 66.04 21.59 0) (hide yes) (effects (font (size 1.27 1.27)))) (property "Value" "+5V" (at 66.04 26.669999999999998 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 66.04 24.13 0) (hide yes) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "4f2ad776-1f92-4898-beac-1ed1e6771e70")) (instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR575") (unit 1)))))
+	(symbol (lib_id "power:+5V") (at 66.04 24.13 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "fab32550-73dc-4683-942c-941142bbe55b") (property "Reference" "#PWR0245" (at 66.04 21.59 0) (hide yes) (effects (font (size 1.27 1.27)))) (property "Value" "+5V" (at 66.04 26.669999999999998 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 66.04 24.13 0) (hide yes) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "4f2ad776-1f92-4898-beac-1ed1e6771e70")) (instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0245") (unit 1)))))
 	(wire (pts (xy 66.04 34.29) (xy 66.04 36.83)) (stroke (width 0) (type default)) (uuid "42c86194-da1b-4a84-bd3b-48b918dc5a53"))
-	(symbol (lib_id "power:GND") (at 66.04 36.83 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "be052d89-5fd7-413c-9bfb-eca35ddf7ebf") (property "Reference" "#PWR576" (at 66.04 34.29 0) (hide yes) (effects (font (size 1.27 1.27)))) (property "Value" "GND" (at 66.04 39.37 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 66.04 36.83 0) (hide yes) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "7d87a443-dea9-49bf-b208-1e15d58d1f99")) (instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR576") (unit 1)))))
-	(symbol (lib_id "Device:C") (at 83.82000000000001 30.48 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "7e99b850-daae-48c7-868f-f25054363462") (property "Reference" "C536" (at 86.36000000000001 29.21 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "22uF" (at 86.36000000000001 31.75 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Capacitor_SMD:C_1206_3216Metric" (at 83.82000000000001 30.48 0) (hide yes) (effects (font (size 1.27 1.27)))) (property "LCSC" "C12891" (at 83.82000000000001 30.48 0) (hide yes) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "aa44dfbd-6f28-40d9-8975-e12e44f58e71")) (pin "2" (uuid "57492ef9-1a32-480d-a8d9-c20f416fd462")) (instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "C536") (unit 1)))))
+	(symbol (lib_id "power:GND") (at 66.04 36.83 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "be052d89-5fd7-413c-9bfb-eca35ddf7ebf") (property "Reference" "#PWR0244" (at 66.04 34.29 0) (hide yes) (effects (font (size 1.27 1.27)))) (property "Value" "GND" (at 66.04 39.37 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 66.04 36.83 0) (hide yes) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "7d87a443-dea9-49bf-b208-1e15d58d1f99")) (instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0244") (unit 1)))))
+	(symbol (lib_id "Device:C") (at 83.82000000000001 30.48 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "7e99b850-daae-48c7-868f-f25054363462") (property "Reference" "C435" (at 86.36000000000001 29.21 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "22uF" (at 86.36000000000001 31.75 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Capacitor_SMD:C_1206_3216Metric" (at 83.82000000000001 30.48 0) (hide yes) (effects (font (size 1.27 1.27)))) (property "LCSC" "C12891" (at 83.82000000000001 30.48 0) (hide yes) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "aa44dfbd-6f28-40d9-8975-e12e44f58e71")) (pin "2" (uuid "57492ef9-1a32-480d-a8d9-c20f416fd462")) (instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "C435") (unit 1)))))
 	(wire (pts (xy 83.82 26.67) (xy 83.82 24.13)) (stroke (width 0) (type default)) (uuid "7bb955f9-4caf-47ea-a4dd-e2247b4fd2e5"))
 	(global_label "+12V_PA" (shape bidirectional) (at 83.82 24.13 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "aa22cded-c63e-4bf1-8fe2-6c29bfdbe2e6"))
 	(wire (pts (xy 83.82 34.29) (xy 83.82 36.83)) (stroke (width 0) (type default)) (uuid "a44fa7f8-1de4-4f2c-b883-54a7a1dafff2"))
-	(symbol (lib_id "power:GND") (at 83.82000000000001 36.83 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "d06b04e3-e8d6-4893-b8af-dfc3a5c8126f") (property "Reference" "#PWR577" (at 83.82000000000001 34.29 0) (hide yes) (effects (font (size 1.27 1.27)))) (property "Value" "GND" (at 83.82000000000001 39.37 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 83.82000000000001 36.83 0) (hide yes) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "fdaeaa98-a462-453b-a29a-e3ef1bc748f2")) (instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR577") (unit 1)))))
+	(symbol (lib_id "power:GND") (at 83.82000000000001 36.83 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "d06b04e3-e8d6-4893-b8af-dfc3a5c8126f") (property "Reference" "#PWR0243" (at 83.82000000000001 34.29 0) (hide yes) (effects (font (size 1.27 1.27)))) (property "Value" "GND" (at 83.82000000000001 39.37 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 83.82000000000001 36.83 0) (hide yes) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "fdaeaa98-a462-453b-a29a-e3ef1bc748f2")) (instances (project "skimmer" (path "/0e579e83-9566-4efa-8aa8-4c2586e4e390/bd206d21-a9e0-44fd-ab8d-d76e1752ebe0" (reference "#PWR0243") (unit 1)))))
 )
