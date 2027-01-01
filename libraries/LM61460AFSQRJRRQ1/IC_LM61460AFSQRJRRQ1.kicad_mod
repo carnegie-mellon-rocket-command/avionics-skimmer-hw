@@ -3884,6 +3884,6 @@
   (fp_line (start 2.45 -2.2) (end -2.45 -2.2) (layer F.CrtYd) (width 0.05))
   (fp_circle (center -2.9 -1.4) (end -2.8 -1.4) (layer F.SilkS) (width 0.2))
   (fp_circle (center -2.9 -1.4) (end -2.8 -1.4) (layer F.Fab) (width 0.2))
-  (model "${KIPRJMOD}/ExternalSymbolsUsed/LM61460AFSQRJRRQ1/LM61460AFSQRJRRQ1.step"
+  (model "${KIPRJMOD}/libraries/LM61460AFSQRJRRQ1/LM61460AFSQRJRRQ1.step"
     (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
 )

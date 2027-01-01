@@ -26,6 +26,6 @@
 	(lib (name "Y_OT3225100") (type "KiCad") (uri "${KIPRJMOD}/libraries/Y_OT3225100/Y_OT3225100.kicad_sym") (options "") (descr ""))
 	(lib (name "Y_OT322525") (type "KiCad") (uri "${KIPRJMOD}/libraries/Y_OT322525/Y_OT322525.kicad_sym") (options "") (descr ""))
 	(lib (name "Y_X1G0054210307") (type "KiCad") (uri "${KIPRJMOD}/libraries/Y_X1G0054210307/Y_X1G0054210307.kicad_sym") (options "") (descr ""))
-	(lib (name "LM61460AFSQRJRRQ1") (type "KiCad") (uri "${KIPRJMOD}/ExternalSymbolsUsed/LM61460AFSQRJRRQ1/LM61460AFSQRJRRQ1.kicad_sym") (options "") (descr ""))
-	(lib (name "ADP1755ACPZ-R7") (type "KiCad") (uri "${KIPRJMOD}/ExternalSymbolsUsed/ADP1755ACPZ-R7/ADP1755ACPZ-R7.kicad_sym") (options "") (descr ""))
+	(lib (name "LM61460AFSQRJRRQ1") (type "KiCad") (uri "${KIPRJMOD}/libraries/LM61460AFSQRJRRQ1/LM61460AFSQRJRRQ1.kicad_sym") (options "") (descr ""))
+	(lib (name "ADP1755ACPZ-R7") (type "KiCad") (uri "${KIPRJMOD}/libraries/ADP1755ACPZ-R7/ADP1755ACPZ-R7.kicad_sym") (options "") (descr ""))
 )
